@@ -289,6 +289,7 @@ legend span{display:block;font-family:var(--texto);font-size:13px;font-weight:70
   .marca__icone{width:34px;height:34px}
   .abertura h1{font-size:clamp(2.7rem,13vw,3.6rem)}
   .abertura h1 em{white-space:normal}
+  .abertura h1 .junto{white-space:nowrap}
   .acoes .btn{flex:1 1 100%}
   .fatos{gap:14px 22px}
   .flutua--agenda{left:-14px}
