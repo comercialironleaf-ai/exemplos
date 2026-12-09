@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lâmina Volt · Barbearia em Chapecó (exemplo)</title>
+<meta name="description" content="Página de exemplo feita pela Ironleaf: barbearia com agendamento de horário pelo celular.">
+<meta name="theme-color" content="#0b0a0d">
+<link rel="preload" href="assets/fontes/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0a0d'/%3E%3Crect x='11' y='4' width='10' height='24' rx='5' fill='%23fff'/%3E%3Cpath d='M11 9l10-4v5l-10 4zM11 19l10-4v5l-10 4z' fill='%23ff2e88'/%3E%3Ccircle cx='16' cy='4' r='3' fill='%23d4ff3a'/%3E%3Ccircle cx='16' cy='28' r='3' fill='%23d4ff3a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="aviso-demo">
+  <span>Exemplo criado pela Ironleaf · empresa fictícia</span>
+  <a href="https://ironleaf-76b.pages.dev/#comecar">Quero uma assim →</a>
+</div>
+
+<div class="grao" aria-hidden="true"></div>
+<div class="brilho-cursor" aria-hidden="true"></div>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Lâmina Volt, início">
+    <span class="marca__poste" aria-hidden="true"><i></i></span>
+    <span class="marca__nome">LÂMINA<b>VOLT</b></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#servicos">Serviços</a>
+    <a href="#barbeiros">Barbeiros</a>
+    <a href="#horarios">Horários</a>
+  </nav>
+  <a class="btn btn--lima btn--peq" href="#agendar">Marcar horário</a>
+</header>
+
+<main>
+  <!-- 1. Abertura -->
+  <section class="abre" id="inicio">
+    <div class="abre__eco" aria-hidden="true">
+      <span>NAVALHA NAVALHA NAVALHA NAVALHA</span>
+      <span>DEGRADÊ DEGRADÊ DEGRADÊ DEGRADÊ</span>
+      <span>BARBA BARBA BARBA BARBA BARBA</span>
+    </div>
+
+    <div class="placa" aria-hidden="true">
+      <svg class="placa__navalha" viewBox="0 0 220 70">
+        <path class="tubo" pathLength="1" d="M8 46 L96 46 Q112 46 116 34 L120 22 Q122 14 132 14 L208 14 Q214 14 212 22 L204 46 Q202 54 192 54 L120 54"/>
+        <path class="tubo tubo--b" pathLength="1" d="M8 46 Q4 46 4 40 Q4 34 10 34 L92 34"/>
+        <circle class="tubo tubo--b" pathLength="1" cx="122" cy="44" r="4"/>
+      </svg>
+      <span class="placa__txt">aberto pra você</span>
+    </div>
+
+    <h1 class="abre__titulo">
+      <span class="linha linha--a" data-mov="-0.35"><span class="linha__in">CORTE</span></span>
+      <span class="linha linha--b" data-mov="0.28"><em class="linha__in">AFIADO.</em></span>
+      <span class="sr">Corte afiado, com hora marcada. Barbearia em Chapecó.</span>
+    </h1>
+
+    <div class="poste" aria-hidden="true" data-mov-y="-0.18">
+      <span class="poste__tampa"></span>
+      <span class="poste__tubo"><i></i></span>
+      <span class="poste__tampa poste__tampa--base"></span>
+    </div>
+
+    <div class="adesivo adesivo--a" aria-hidden="true">Hora<br>marcada</div>
+    <div class="adesivo adesivo--b" aria-hidden="true">Chapecó · SC</div>
+
+    <div class="abre__base">
+      <p class="abre__sub">Barbearia em Chapecó. Corte, barba e acabamento na navalha. <strong>Escolha o barbeiro e o horário aqui, em um minuto.</strong></p>
+      <div class="abre__acoes">
+        <a class="btn btn--lima" href="#agendar">Marcar horário</a>
+        <a class="btn btn--linha" href="#servicos">Ver preços</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Faixas -->
+  <div class="faixas" aria-hidden="true">
+    <div class="faixa faixa--rosa"><div class="faixa__trilho" data-vel="1"><span>CORTE ✦ BARBA ✦ NAVALHA ✦ DEGRADÊ ✦ PIGMENTAÇÃO ✦ SOBRANCELHA ✦&nbsp;</span><span>CORTE ✦ BARBA ✦ NAVALHA ✦ DEGRADÊ ✦ PIGMENTAÇÃO ✦ SOBRANCELHA ✦&nbsp;</span></div></div>
+    <div class="faixa faixa--lima"><div class="faixa__trilho" data-vel="-1.3"><span>SEM FILA ★ HORA MARCADA ★ SENTA E RELAXA ★ SEM FILA ★ HORA MARCADA ★&nbsp;</span><span>SEM FILA ★ HORA MARCADA ★ SENTA E RELAXA ★ SEM FILA ★ HORA MARCADA ★&nbsp;</span></div></div>
+  </div>
+
+  <!-- 2. Serviços -->
+  <section class="secao servicos-sec" id="servicos">
+    <div class="cab">
+      <p class="rot">Serviços</p>
+      <h2 class="gigante"><span class="cortina">O que sai</span> <span class="cortina cortina--rosa">da cadeira</span></h2>
+      <p class="cab__sub">Preços de partida. O valor final depende do cabelo e do que você pedir, e o barbeiro fala antes de começar.</p>
+    </div>
+
+    <ul class="cardapio">
+      <li class="item" data-serv="corte">
+        <div class="item__nome"><h3>Corte</h3><span class="item__tempo">40 min</span></div>
+        <p class="item__desc">Máquina, tesoura ou os dois. Degradê, social ou do seu jeito.</p>
+        <span class="item__preco"><small>a partir de</small> R$&nbsp;45</span>
+        <button class="item__add" type="button" data-escolhe="corte" aria-label="Marcar corte">Marcar <span aria-hidden="true">→</span></button>
+      </li>
+      <li class="item" data-serv="barba">
+        <div class="item__nome"><h3>Barba</h3><span class="item__tempo">30 min</span></div>
+        <p class="item__desc">Toalha quente, navalha e óleo no fim. Sai macia.</p>
+        <span class="item__preco"><small>a partir de</small> R$&nbsp;35</span>
+        <button class="item__add" type="button" data-escolhe="barba" aria-label="Marcar barba">Marcar <span aria-hidden="true">→</span></button>
+      </li>
+      <li class="item item--destaque" data-serv="combo">
+        <div class="item__nome"><h3>Corte + barba</h3><span class="item__tempo">1h10</span></div>
+        <p class="item__desc">O pacote completo. Sai mais em conta que separado.</p>
+        <span class="item__preco"><small>a partir de</small> R$&nbsp;70</span>
+        <button class="item__add" type="button" data-escolhe="combo" aria-label="Marcar corte e barba">Marcar <span aria-hidden="true">→</span></button>
+        <span class="item__selo" aria-hidden="true">o mais pedido</span>
+      </li>
+      <li class="item" data-serv="pigmentacao">
+        <div class="item__nome"><h3>Pigmentação</h3><span class="item__tempo">20 min</span></div>
+        <p class="item__desc">Disfarça falhas na barba ou no cabelo. Efeito natural.</p>
+        <span class="item__preco"><small>a partir de</small> R$&nbsp;30</span>
+        <button class="item__add" type="button" data-escolhe="pigmentacao" aria-label="Marcar pigmentação">Marcar <span aria-hidden="true">→</span></button>
+      </li>
+      <li class="item" data-serv="sobrancelha">
+        <div class="item__nome"><h3>Sobrancelha</h3><span class="item__tempo">10 min</span></div>
+        <p class="item__desc">Limpeza na navalha ou na pinça, sem exagero.</p>
+        <span class="item__preco"><small>a partir de</small> R$&nbsp;15</span>
+        <button class="item__add" type="button" data-escolhe="sobrancelha" aria-label="Marcar sobrancelha">Marcar <span aria-hidden="true">→</span></button>
+      </li>
+      <li class="item" data-serv="pezinho">
+        <div class="item__nome"><h3>Pezinho</h3><span class="item__tempo">15 min</span></div>
+        <p class="item__desc">Só o contorno, para manter o corte em dia entre uma visita e outra.</p>
+        <span class="item__preco"><small>a partir de</small> R$&nbsp;20</span>
+        <button class="item__add" type="button" data-escolhe="pezinho" aria-label="Marcar pezinho">Marcar <span aria-hidden="true">→</span></button>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 3. O corte: palavras que correm com a rolagem -->
+  <section class="estilo" id="estilo" aria-labelledby="estiloTit">
+    <p class="rot estilo__rot">Do jeito da casa</p>
+    <h2 class="sr" id="estiloTit">Como é o atendimento</h2>
+    <article class="painel" data-dir="1">
+      <h3 class="painel__palavra">DEGRADÊ</h3>
+      <div class="painel__info"><span class="painel__n" aria-hidden="true">01</span><p>Do baixo ao alto, do jeito que você pedir. Pode mostrar uma foto no celular.</p></div>
+    </article>
+    <article class="painel painel--rosa" data-dir="-1">
+      <h3 class="painel__palavra">NAVALHA</h3>
+      <div class="painel__info"><span class="painel__n" aria-hidden="true">02</span><p>Acabamento na navalha, com lâmina nova para cada cliente.</p></div>
+    </article>
+    <article class="painel painel--lima" data-dir="1">
+      <h3 class="painel__palavra">TOALHA QUENTE</h3>
+      <div class="painel__info"><span class="painel__n" aria-hidden="true">03</span><p>Barba com toalha quente e óleo. A pele não fica irritada.</p></div>
+    </article>
+    <article class="painel" data-dir="-1">
+      <h3 class="painel__palavra">SEM FILA</h3>
+      <div class="painel__info"><span class="painel__n" aria-hidden="true">04</span><p>Você marca o horário e senta na hora. Sem esperar no sofá.</p></div>
+    </article>
+  </section>
+
+  <!-- 4. Barbeiros -->
+  <section class="secao barbeiros-sec" id="barbeiros">
+    <div class="cab">
+      <p class="rot">Barbeiros</p>
+      <h2 class="gigante"><span class="cortina">Escolha</span> <span class="cortina cortina--lima">quem corta</span></h2>
+      <p class="cab__sub">Três cadeiras, três estilos. Ou deixe a gente escolher quem estiver livre.</p>
+    </div>
+    <div class="barbeiros">
+      <article class="barbeiro barbeiro--rosa">
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/><path d="M28 86 L92 86 M34 86 L40 44 Q60 30 80 44 L86 86" class="avatar__traco"/><path d="M44 62h32M44 72h32" class="avatar__traco avatar__traco--fino"/></svg>
+          <span>R</span>
+        </div>
+        <h3>Rafa</h3>
+        <p><b>Bom de:</b> degradê, risquinho e corte bem curto.</p>
+        <button class="btn btn--rosa btn--larga" type="button" data-barbeiro="Rafa">Marcar com Rafa</button>
+      </article>
+      <article class="barbeiro barbeiro--lima">
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/><path d="M24 74 L70 74 Q82 74 86 64 L90 50 Q92 44 98 44" class="avatar__traco"/><path d="M24 74 Q20 74 20 68 Q20 62 26 62 L66 62" class="avatar__traco avatar__traco--fino"/></svg>
+          <span>D</span>
+        </div>
+        <h3>Duda</h3>
+        <p><b>Boa de:</b> barba cheia, navalha e toalha quente.</p>
+        <button class="btn btn--lima btn--larga" type="button" data-barbeiro="Duda">Marcar com Duda</button>
+      </article>
+      <article class="barbeiro barbeiro--branco">
+        <div class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54"/><circle cx="40" cy="82" r="10" class="avatar__traco"/><circle cx="80" cy="82" r="10" class="avatar__traco"/><path d="M46 74 L78 30 M74 74 L42 30" class="avatar__traco"/></svg>
+          <span>T</span>
+        </div>
+        <h3>Téo</h3>
+        <p><b>Bom de:</b> tesoura, cabelo comprido e pigmentação.</p>
+        <button class="btn btn--branco btn--larga" type="button" data-barbeiro="Téo">Marcar com Téo</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. Agendamento -->
+  <section class="secao agendar-sec" id="agendar">
+    <div class="cab">
+      <p class="rot">Agenda</p>
+      <h2 class="gigante"><span class="cortina">Marque</span> <span class="cortina cortina--rosa">seu horário</span></h2>
+      <p class="cab__sub">Quatro passos, um minuto. No fim, a mensagem vai pronta pelo WhatsApp.</p>
+    </div>
+
+    <div class="agenda" id="agenda" data-passo="1">
+      <ol class="passos-barra" aria-label="Passos do agendamento">
+        <li><button type="button" data-ir="1" aria-current="step"><b>1</b> Serviço</button></li>
+        <li><button type="button" data-ir="2" disabled><b>2</b> Barbeiro</button></li>
+        <li><button type="button" data-ir="3" disabled><b>3</b> Dia e hora</button></li>
+        <li><button type="button" data-ir="4" disabled><b>4</b> Confirmar</button></li>
+      </ol>
+
+      <form class="agenda__form" id="formAgenda" novalidate>
+        <fieldset class="etapa" data-etapa="1">
+          <legend tabindex="-1">O que vai ser hoje?</legend>
+          <p class="etapa__dica">Pode escolher mais de um.</p>
+          <div class="opcoes opcoes--serv" id="opServicos"></div>
+          <p class="aviso-combo" id="avisoCombo" hidden>Corte e barba juntos viraram o combo: sai por <b>a partir de R$ 70</b>.</p>
+          <p class="erro" id="erro1" role="alert"></p>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="2" hidden>
+          <legend tabindex="-1">Com quem você quer cortar?</legend>
+          <div class="opcoes opcoes--barb" id="opBarbeiros"></div>
+          <p class="erro" id="erro2" role="alert"></p>
+        </fieldset>
+
+        <div class="etapa" data-etapa="3" hidden>
+          <fieldset>
+            <legend tabindex="-1" id="leg3">Que dia?</legend>
+            <p class="etapa__dica">Domingo a barbearia fecha.</p>
+            <div class="dias" id="opDias"></div>
+          </fieldset>
+          <fieldset class="horas-campo">
+            <legend id="legHora">Que horas?</legend>
+            <div class="horas" id="opHoras"><p class="horas__vazio">Escolha um dia primeiro.</p></div>
+          </fieldset>
+          <p class="erro" id="erro3" role="alert"></p>
+        </div>
+
+        <div class="etapa" data-etapa="4" hidden>
+          <h3 class="etapa__tit" tabindex="-1" id="tit4">Quase lá. Como você se chama?</h3>
+          <div class="campo">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" autocomplete="given-name" placeholder="Ex.: Lucas" maxlength="40" required>
+          </div>
+          <p class="erro" id="erro4" role="alert"></p>
+          <p class="etapa__dica">Confira a comanda. O barbeiro confirma o horário pelo WhatsApp.</p>
+        </div>
+
+        <div class="agenda__nav">
+          <button class="btn btn--linha" type="button" id="voltar" aria-label="Voltar" hidden><span aria-hidden="true">←</span><span class="voltar__txt" aria-hidden="true"> Voltar</span></button>
+          <button class="btn btn--lima btn--larga" type="submit" id="seguir">Continuar →</button>
+        </div>
+      </form>
+
+      <aside class="comanda" id="comanda" aria-labelledby="comandaTit">
+        <div class="comanda__topo">
+          <h3 id="comandaTit">Comanda</h3>
+          <span class="comanda__furo" aria-hidden="true"></span>
+        </div>
+        <dl class="comanda__lista">
+          <dt>Serviço</dt><dd id="cServ">—</dd>
+          <dt>Barbeiro</dt><dd id="cBarb">—</dd>
+          <dt>Dia</dt><dd id="cDia">—</dd>
+          <dt>Horário</dt><dd id="cHora">—</dd>
+          <dt>Nome</dt><dd id="cNome">—</dd>
+        </dl>
+        <div class="comanda__total"><span>Total <small>a partir de</small></span><b id="cTotal">R$ 0</b></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 6. Como funciona + horários -->
+  <section class="secao horarios-sec" id="horarios">
+    <div class="horarios">
+      <div class="neon-placa" id="placaAberto" aria-live="polite">
+        <span class="neon-placa__txt" id="placaTxt">ABERTO</span>
+        <span class="neon-placa__sub" id="placaSub">agora</span>
+      </div>
+      <div class="horarios__tabela">
+        <p class="rot">Horários</p>
+        <h2 class="medio">Quando a cadeira está livre</h2>
+        <dl class="tabela">
+          <div><dt>Segunda a sexta</dt><dd>9h às 20h</dd></div>
+          <div><dt>Sábado</dt><dd>8h às 17h</dd></div>
+          <div class="tabela__fechado"><dt>Domingo</dt><dd>Fechado</dd></div>
+        </dl>
+        <p class="horarios__nota">Pausa para o almoço das 12h às 13h.</p>
+      </div>
+    </div>
+
+    <ol class="como">
+      <li><span class="como__n">1</span><h3>Escolha aqui</h3><p>Serviço, barbeiro, dia e hora. Tudo nesta página.</p></li>
+      <li><span class="como__n">2</span><h3>Mande no WhatsApp</h3><p>A mensagem já vai pronta. Você só aperta enviar.</p></li>
+      <li><span class="como__n">3</span><h3>Chegue e sente</h3><p>O barbeiro confirma e a cadeira fica guardada para você.</p></li>
+    </ol>
+  </section>
+
+  <!-- 7. Chamada final -->
+  <section class="fim" id="fim">
+    <p class="fim__gigante" aria-hidden="true"><span>SENTA</span><span>AÍ.</span></p>
+    <div class="fim__caixa">
+      <h2>Sua cadeira está esperando.</h2>
+      <p>Marque agora e chegue só na hora.</p>
+      <a class="btn btn--lima btn--grande" href="#agendar">Marcar meu horário</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__linha">
+    <a class="marca" href="#inicio" aria-label="Lâmina Volt, início">
+      <span class="marca__poste" aria-hidden="true"><i></i></span>
+      <span class="marca__nome">LÂMINA<b>VOLT</b></span>
+    </a>
+    <p>Barbearia · Chapecó, SC · Fechado aos domingos</p>
+  </div>
+  <div class="rodape__linha rodape__linha--fim">
+    <p>Página de exemplo feita pela Ironleaf Software. A Lâmina Volt é uma empresa fictícia.</p>
+    <a href="../">← Ver todos os exemplos</a>
+  </div>
+</footer>
+
+<button class="whats-flut" type="button" id="whatsFlut" aria-label="Falar com a barbearia pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</button>
+
+<dialog class="modal" id="modal" aria-labelledby="modalTit">
+  <div class="modal__corpo">
+    <p class="modal__tag">Demonstração</p>
+    <h2 id="modalTit">Na página real, isto abre o WhatsApp da empresa com esta mensagem:</h2>
+    <div class="bolha" id="mensagem"></div>
+    <p class="modal__nota">Nada foi enviado. Esta é uma página de exemplo.</p>
+    <div class="modal__acoes">
+      <a class="btn btn--lima" href="https://ironleaf-76b.pages.dev/#comecar">Quero uma página assim</a>
+      <button class="btn btn--linha" type="button" id="fecharModal">Fechar</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

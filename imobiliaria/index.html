@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vésper Imóveis · Comprar e alugar em Chapecó (exemplo)</title>
+<meta name="description" content="Página de exemplo feita pela Ironleaf: imobiliária com busca de imóveis e simulador de financiamento.">
+<meta name="theme-color" content="#0b0816">
+<link rel="preload" href="assets/fontes/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b0816'/%3E%3Cpath d='M9 27V15a7 7 0 0 1 14 0v12z' fill='none' stroke='%23c9b6ff' stroke-width='2.4'/%3E%3Cpath d='M16 9.5l1.3 3.2 3.2 1.3-3.2 1.3L16 18.5l-1.3-3.2-3.2-1.3 3.2-1.3z' fill='%23ff8a6b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="fixo" id="fixo">
+  <div class="aviso-demo">
+    <span>Exemplo criado pela Ironleaf · empresa fictícia</span>
+    <a href="https://ironleaf-76b.pages.dev/#comecar">Quero uma assim →</a>
+  </div>
+  <header class="topo" id="topo">
+    <a class="marca" href="#inicio" aria-label="Vésper Imóveis, início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 35V18a10 10 0 0 1 20 0v17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 10.5l1.7 4.3 4.3 1.7-4.3 1.7L20 22.5l-1.7-4.3-4.3-1.7 4.3-1.7z" fill="#ff8a6b"/><path d="M6 35h28" stroke="currentColor" stroke-width="2.2"/></svg>
+      <span>Vésper<small>Imóveis</small></span>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#destaques">Destaques</a>
+      <a href="#imoveis">Buscar</a>
+      <a href="#simulador">Simulador</a>
+      <a href="#como">Como funciona</a>
+    </nav>
+    <button class="btn btn--luz btn--peq" type="button" data-whats="geral">Falar com corretor</button>
+  </header>
+</div>
+
+<div class="grao" aria-hidden="true"></div>
+<div class="vinheta" aria-hidden="true"></div>
+<div class="facho" id="facho" aria-hidden="true"></div>
+
+<main>
+  <!-- 1. Abertura: a cidade ao entardecer -->
+  <section class="hero" id="inicio">
+    <div class="hero__palco" id="palco">
+      <div class="cena" id="cena" aria-hidden="true">
+        <div class="camada camada--ceu" data-prof="0.04">
+          <div class="ceu"></div>
+          <div class="estrelas" id="estrelas"></div>
+          <div class="sol"></div>
+        </div>
+        <div class="camada camada--longe" data-prof="0.16"><svg id="skyLonge" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMax slice"></svg></div>
+        <div class="camada camada--meio" data-prof="0.4"><svg id="skyMeio" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMax slice"></svg></div>
+        <div class="neblina"></div>
+        <div class="camada camada--perto" data-prof="1" id="perto">
+          <div class="torre torre--alvo" id="torreAlvo"><span class="torre__topo"></span><div class="torre__janelas" data-cols="5" data-rows="13" data-portal="5"></div></div>
+          <div class="torre torre--dois"><span class="torre__topo"></span><div class="torre__janelas" data-cols="4" data-rows="16"></div></div>
+          <div class="torre torre--tres"><div class="torre__janelas" data-cols="3" data-rows="10"></div></div>
+          <div class="torre torre--quatro"><div class="torre__janelas" data-cols="3" data-rows="7"></div></div>
+          <div class="etiqueta" id="etiqueta"><i></i><b>VS-101 · Centro</b><span>a partir de R$ 890 mil</span></div>
+        </div>
+      </div>
+
+      <div class="hero__txt" id="heroTxt">
+        <p class="sobre"><i></i> Imóveis em Chapecó · venda e aluguel</p>
+        <h1 class="titulo-hero">
+          <span class="linha"><span>Tem uma janela</span></span>
+          <span class="linha"><span><em>acesa</em> esperando</span></span>
+          <span class="linha"><span>por você.</span></span>
+        </h1>
+        <p class="hero__sub">Apartamentos, casas, terrenos e salas para comprar ou alugar. Filtre, simule a parcela e marque a visita pelo celular.</p>
+        <div class="hero__acoes">
+          <a class="btn btn--luz" href="#imoveis">Ver imóveis</a>
+          <a class="btn btn--vidro" href="#simulador">Simular parcela</a>
+        </div>
+      </div>
+
+      <div class="hero__rolar" id="rolar" aria-hidden="true"><span>Role para entrar</span><i></i></div>
+      <div class="hero__veu" id="veu" aria-hidden="true"><p>Entre.<span>Os imóveis estão aqui dentro.</span></p></div>
+    </div>
+  </section>
+
+  <!-- 2. Destaques: trilho horizontal fixado -->
+  <section class="destaques" id="destaques" aria-labelledby="destTit">
+    <div class="destaques__palco" id="destPalco">
+      <div class="dest__mover" id="destMover">
+        <div class="destaques__cab">
+          <p class="rot">Escolhidos a dedo</p>
+          <h2 id="destTit" class="revela">Cinco imóveis que <em>pedem</em> uma visita</h2>
+          <p class="destaques__dica"><span class="so-pc">Continue rolando: eles passam por você.</span><span class="so-cel">Arraste para o lado para ver todos.</span></p>
+        </div>
+        <div class="trilho" id="trilho"><!-- cartões entram aqui pelo app.js --></div>
+      </div>
+      <div class="progresso" aria-hidden="true"><i id="progresso"></i></div>
+    </div>
+  </section>
+
+  <!-- 3. Busca com filtros -->
+  <section class="secao busca" id="imoveis" aria-labelledby="buscaTit">
+    <div class="cab">
+      <p class="rot">Todos os imóveis</p>
+      <h2 id="buscaTit" class="revela">Ache o seu em <em>segundos</em></h2>
+      <p class="cab__sub">Escolha o que importa. A lista muda na hora.</p>
+    </div>
+
+    <form class="filtros" id="filtros" novalidate>
+      <fieldset class="filtro filtro--negocio">
+        <legend>Você quer</legend>
+        <div class="segmento">
+          <label><input type="radio" name="negocio" value="venda" checked><span>Comprar</span></label>
+          <label><input type="radio" name="negocio" value="aluguel"><span>Alugar</span></label>
+        </div>
+      </fieldset>
+      <fieldset class="filtro filtro--tipo">
+        <legend>Tipo</legend>
+        <div class="chips">
+          <label><input type="radio" name="tipo" value="todos" checked><span>Todos</span></label>
+          <label><input type="radio" name="tipo" value="apartamento"><span>Apartamento</span></label>
+          <label><input type="radio" name="tipo" value="casa"><span>Casa</span></label>
+          <label><input type="radio" name="tipo" value="terreno"><span>Terreno</span></label>
+          <label><input type="radio" name="tipo" value="sala"><span>Sala comercial</span></label>
+        </div>
+      </fieldset>
+      <div class="filtro">
+        <label for="fBairro">Bairro</label>
+        <div class="seletor"><select id="fBairro" name="bairro"></select></div>
+      </div>
+      <div class="filtro">
+        <label for="fPreco">Faixa de preço</label>
+        <div class="seletor"><select id="fPreco" name="preco"></select></div>
+      </div>
+      <fieldset class="filtro filtro--quartos">
+        <legend>Quartos, no mínimo</legend>
+        <div class="chips chips--num">
+          <label><input type="radio" name="quartos" value="0" checked><span>Qualquer</span></label>
+          <label><input type="radio" name="quartos" value="1"><span>1+</span></label>
+          <label><input type="radio" name="quartos" value="2"><span>2+</span></label>
+          <label><input type="radio" name="quartos" value="3"><span>3+</span></label>
+          <label><input type="radio" name="quartos" value="4"><span>4+</span></label>
+        </div>
+      </fieldset>
+    </form>
+
+    <div class="busca__barra">
+      <p class="contagem" id="contagem" aria-live="polite"><b>0</b> imóveis</p>
+      <button class="limpar" type="button" id="limpar">Limpar filtros</button>
+    </div>
+
+    <div class="grade" id="grade"></div>
+
+    <div class="vazio" id="vazio" hidden>
+      <span class="vazio__num" aria-hidden="true">0</span>
+      <div>
+        <h3>Nenhum imóvel com esses filtros.</h3>
+        <p>Tente outro bairro, menos quartos ou uma faixa de preço maior. Ou peça para um corretor procurar por você.</p>
+        <div class="vazio__acoes">
+          <button class="btn btn--luz" type="button" id="limpar2">Limpar filtros</button>
+          <button class="btn btn--vidro" type="button" data-whats="procura">Pedir para um corretor</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Simulador de financiamento -->
+  <section class="secao simul-sec" id="simulador" aria-labelledby="simTit">
+    <div class="cab">
+      <p class="rot">Simulador de financiamento</p>
+      <h2 id="simTit" class="revela">Quanto fica a <em>parcela?</em></h2>
+      <p class="cab__sub">Mexa nos valores e veja na hora. Dá para comparar os dois jeitos de pagar.</p>
+    </div>
+
+    <div class="simul">
+      <form class="simul__form" id="simForm" novalidate>
+        <div class="campo">
+          <label for="simLista">Usar um imóvel à venda <small>(opcional)</small></label>
+          <div class="seletor"><select id="simLista"></select></div>
+        </div>
+
+        <div class="campo">
+          <label for="simValor">Valor do imóvel</label>
+          <div class="moeda"><span aria-hidden="true">R$</span><input id="simValor" type="text" inputmode="numeric" autocomplete="off" value="450.000" aria-describedby="erroValor"></div>
+          <p class="erro" id="erroValor">Digite um valor entre R$ 50.000 e R$ 20.000.000.</p>
+        </div>
+
+        <div class="campo">
+          <div class="campo__linha"><label for="simEntrada">Entrada</label><output id="simEntradaOut" for="simEntrada"></output></div>
+          <input type="range" id="simEntrada" min="20" max="90" step="1" value="20">
+          <p class="dica">Os bancos pedem no mínimo 20% de entrada.</p>
+        </div>
+
+        <div class="campo">
+          <div class="campo__linha"><label for="simPrazo">Prazo</label><output id="simPrazoOut" for="simPrazo"></output></div>
+          <input type="range" id="simPrazo" min="5" max="35" step="1" value="30">
+        </div>
+
+        <div class="campo">
+          <label for="simTaxa">Juros ao ano</label>
+          <div class="taxa"><input id="simTaxa" type="text" inputmode="decimal" autocomplete="off" value="11,5" aria-describedby="erroTaxa dicaTaxa"><span aria-hidden="true">% ao ano</span></div>
+          <p class="dica" id="dicaTaxa">Valor médio de mercado. Troque pela taxa que o seu banco oferecer.</p>
+          <p class="erro" id="erroTaxa">Digite uma taxa entre 1% e 30% ao ano.</p>
+        </div>
+
+        <fieldset class="campo">
+          <legend>Jeito de pagar</legend>
+          <div class="segmento segmento--sistema">
+            <label><input type="radio" name="sistema" value="sac" checked><span>SAC<small>começa maior e diminui</small></span></label>
+            <label><input type="radio" name="sistema" value="price"><span>Price<small>parcela sempre igual</small></span></label>
+          </div>
+        </fieldset>
+      </form>
+
+      <div class="simul__res" id="simRes">
+        <div class="placar" aria-live="polite" aria-atomic="true">
+          <div class="placar__item placar__item--grande">
+            <span id="rotPrimeira">Primeira parcela</span>
+            <b id="resPrimeira">R$ 0</b>
+          </div>
+          <div class="placar__item" id="boxUltima">
+            <span id="rotUltima">Última parcela</span>
+            <b id="resUltima">R$ 0</b>
+          </div>
+        </div>
+        <dl class="numeros">
+          <div><dt>Valor financiado</dt><dd id="resFinanciado">R$ 0</dd></div>
+          <div><dt>Total pago ao banco</dt><dd id="resTotal">R$ 0</dd></div>
+          <div><dt>Só de juros</dt><dd id="resJuros">R$ 0</dd></div>
+          <div><dt>Renda sugerida</dt><dd id="resRenda">R$ 0</dd></div>
+        </dl>
+        <figure class="grafico">
+          <svg id="grafico" viewBox="0 0 600 220" role="img" aria-labelledby="graficoDesc"></svg>
+          <figcaption id="graficoDesc"><span class="leg leg--amort">Parte que abate a dívida</span><span class="leg leg--juros">Juros</span><span class="leg-nota">Parcela no começo de cada ano</span></figcaption>
+        </figure>
+        <p class="aviso-sim"><b>Simulação aproximada, sem valor de proposta; o banco confirma.</b> Não inclui seguros, taxas do banco nem correção (TR). Renda sugerida: a parcela costuma caber em até 30% da renda da família.</p>
+        <button class="btn btn--luz btn--larga" type="button" id="simWhats">Falar com um corretor</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Como funciona -->
+  <section class="secao como" id="como" aria-labelledby="comoTit">
+    <div class="cab">
+      <p class="rot">Como funciona</p>
+      <h2 id="comoTit" class="revela">Da busca à <em>chave</em>, sem enrolação</h2>
+    </div>
+    <div class="trilhas">
+      <div class="trilha">
+        <h3><span>Para comprar</span></h3>
+        <ol class="passos">
+          <li><span class="passos__n" aria-hidden="true">01</span><div><h4>Escolha e simule</h4><p>Filtre os imóveis e veja quanto fica a parcela antes de sair de casa.</p></div></li>
+          <li><span class="passos__n" aria-hidden="true">02</span><div><h4>Visite com um corretor</h4><p>Marque o horário pelo WhatsApp. O corretor te encontra no imóvel.</p></div></li>
+          <li><span class="passos__n" aria-hidden="true">03</span><div><h4>Proposta e banco</h4><p>A gente ajuda com a proposta, os documentos e o pedido de financiamento.</p></div></li>
+        </ol>
+      </div>
+      <div class="trilha">
+        <h3><span>Para alugar</span></h3>
+        <ol class="passos">
+          <li><span class="passos__n" aria-hidden="true">01</span><div><h4>Encontre o imóvel</h4><p>Use o filtro “Alugar” e veja o valor do aluguel de cada um.</p></div></li>
+          <li><span class="passos__n" aria-hidden="true">02</span><div><h4>Faça a visita</h4><p>Veja o imóvel de perto, no horário que for melhor para você.</p></div></li>
+          <li><span class="passos__n" aria-hidden="true">03</span><div><h4>Cadastro e contrato</h4><p>Mande os documentos pelo celular. Tudo aprovado, você assina e pega a chave.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Chamada final -->
+  <section class="final" id="contato" aria-labelledby="finalTit">
+    <div class="final__palavra" aria-hidden="true">Vésper</div>
+    <div class="final__txt">
+      <p class="rot">Vamos conversar?</p>
+      <h2 id="finalTit" class="revela">Sua próxima chave <em>está</em> por aqui.</h2>
+      <p>Conte o que procura. Um corretor responde pelo WhatsApp e separa as opções para você.</p>
+      <div class="final__acoes">
+        <button class="btn btn--luz" type="button" data-whats="geral">Falar com um corretor</button>
+        <button class="btn btn--vidro" type="button" data-whats="anunciar">Quero anunciar meu imóvel</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__linha">
+    <a class="marca" href="#inicio" aria-label="Vésper Imóveis, início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 35V18a10 10 0 0 1 20 0v17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 10.5l1.7 4.3 4.3 1.7-4.3 1.7L20 22.5l-1.7-4.3-4.3-1.7 4.3-1.7z" fill="#ff8a6b"/><path d="M6 35h28" stroke="currentColor" stroke-width="2.2"/></svg>
+      <span>Vésper<small>Imóveis</small></span>
+    </a>
+    <p>Chapecó, SC · Venda e aluguel de imóveis</p>
+  </div>
+  <div class="rodape__linha rodape__linha--fim">
+    <p>Página de exemplo feita pela Ironleaf Software. A Vésper Imóveis é uma empresa fictícia; os imóveis e os valores são ilustrativos.</p>
+    <a href="../">← Ver todos os exemplos</a>
+  </div>
+</footer>
+
+<button class="whats-flut" type="button" data-whats="geral" aria-label="Falar com um corretor pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</button>
+
+<!-- Detalhe do imóvel -->
+<dialog class="detalhe" id="detalhe" aria-labelledby="detTit">
+  <button class="fechar" type="button" id="detFechar" aria-label="Fechar detalhes">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="detalhe__grade">
+    <div class="detalhe__arte" id="detArte"></div>
+    <div class="detalhe__info">
+      <p class="det__cod" id="detCod"></p>
+      <h2 id="detTit"></h2>
+      <p class="det__preco" id="detPreco"></p>
+      <ul class="det__dados" id="detDados"></ul>
+      <p class="det__desc" id="detDesc"></p>
+      <form class="visita" id="visitaForm" novalidate>
+        <h3>Quero visitar</h3>
+        <div class="campo">
+          <label for="visNome">Seu nome</label>
+          <input id="visNome" name="nome" autocomplete="given-name" placeholder="Como podemos te chamar?" aria-describedby="erroNome">
+          <p class="erro" id="erroNome">Escreva seu nome para o corretor.</p>
+        </div>
+        <fieldset class="campo">
+          <legend>Melhor horário</legend>
+          <div class="chips chips--hora">
+            <label><input type="radio" name="hora" value="de manhã" checked><span>Manhã</span></label>
+            <label><input type="radio" name="hora" value="à tarde"><span>Tarde</span></label>
+            <label><input type="radio" name="hora" value="no fim do dia"><span>Fim do dia</span></label>
+            <label><input type="radio" name="hora" value="no sábado"><span>Sábado</span></label>
+          </div>
+        </fieldset>
+        <div class="visita__acoes">
+          <button class="btn btn--luz" type="submit">Quero visitar</button>
+          <button class="btn btn--vidro" type="button" id="detSimular">Simular financiamento</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</dialog>
+
+<!-- Aviso do WhatsApp (demonstração) -->
+<dialog class="modal" id="modal" aria-labelledby="modalTit">
+  <div class="modal__corpo">
+    <p class="modal__tag">Demonstração</p>
+    <h2 id="modalTit">Na página real, isto abre o WhatsApp da empresa com esta mensagem:</h2>
+    <div class="bolha" id="mensagem"></div>
+    <p class="modal__nota">Nada foi enviado. Esta é uma página de exemplo.</p>
+    <div class="modal__acoes">
+      <a class="btn btn--luz" href="https://ironleaf-76b.pages.dev/#comecar">Quero uma página assim</a>
+      <button class="btn btn--vidro" type="button" id="fecharModal">Fechar</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

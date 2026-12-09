@@ -10,6 +10,9 @@ Landing pages de demonstração feitas pela [Ironleaf Software](https://ironleaf
 | `vet/` | Veterinária e pet shop | Quintal Vet | Agendamento de banho e tosa e lembrete de vacina |
 | `marcenaria/` | Marcenaria e planejados | Cerne Marcenaria | Galeria por ambiente e orçamento em 3 passos |
 | `clima/` | Serviços em casa | Brisa Clima | Calculadora de BTUs e pedido de visita |
+| `barbearia/` | Barbearia | Lâmina Volt | Agenda com serviço, barbeiro, dia e horário |
+| `hamburgueria/` | Hamburgueria e delivery | Estrondo Burger | Cardápio com sacola, monte o seu e pedido pelo WhatsApp |
+| `imobiliaria/` | Imobiliária | Vésper Imóveis | Busca com filtros e simulador de financiamento SAC e Price |
 
 ## Como rodar
 
@@ -28,5 +31,5 @@ Estão em [`BRIEF.md`](BRIEF.md): faixa de "empresa fictícia" sempre visível, 
 - Fontes com licença SIL Open Font License, em `assets/fontes/` de cada pasta.
 - Veterinária: fotos do Unsplash (licença Unsplash), com autor e link em [`vet/CREDITOS.md`](vet/CREDITOS.md).
 - Marcenaria: fotos de domínio público (CC0), listadas em [`marcenaria/CREDITOS.md`](marcenaria/CREDITOS.md).
-- Clínica e climatização: ilustrações desenhadas em código, sem fotos.
+- Clínica, climatização, barbearia, hamburgueria e imobiliária: ilustrações desenhadas em código, sem fotos.
 - Nenhuma imagem mostra clientes nem lugares reais.

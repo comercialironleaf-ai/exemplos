@@ -10,5 +10,11 @@
   X-Robots-Tag: noindex
 /clima/*
   X-Robots-Tag: noindex
+/barbearia/*
+  X-Robots-Tag: noindex
+/hamburgueria/*
+  X-Robots-Tag: noindex
+/imobiliaria/*
+  X-Robots-Tag: noindex
 /*/assets/*
   Cache-Control: public, max-age=604800
