@@ -16,5 +16,7 @@
   X-Robots-Tag: noindex
 /imobiliaria/*
   X-Robots-Tag: noindex
+/oficina/*
+  X-Robots-Tag: noindex
 /*/assets/*
   Cache-Control: public, max-age=604800

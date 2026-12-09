@@ -13,6 +13,7 @@ Landing pages de demonstração feitas pela [Ironleaf Software](https://ironleaf
 | `barbearia/` | Barbearia | Lâmina Volt | Agenda com serviço, barbeiro, dia e horário |
 | `hamburgueria/` | Hamburgueria e delivery | Estrondo Burger | Cardápio com sacola, monte o seu e pedido pelo WhatsApp |
 | `imobiliaria/` | Imobiliária | Vésper Imóveis | Busca com filtros e simulador de financiamento SAC e Price |
+| `oficina/` | Oficina mecânica | Giro Alto | Orçamento por sintoma e tipo de carro, estimativa ao vivo e agendamento |
 
 ## Como rodar
 
@@ -31,5 +32,5 @@ Estão em [`BRIEF.md`](BRIEF.md): faixa de "empresa fictícia" sempre visível, 
 - Fontes com licença SIL Open Font License, em `assets/fontes/` de cada pasta.
 - Veterinária: fotos do Unsplash (licença Unsplash), com autor e link em [`vet/CREDITOS.md`](vet/CREDITOS.md).
 - Marcenaria: fotos de domínio público (CC0), listadas em [`marcenaria/CREDITOS.md`](marcenaria/CREDITOS.md).
-- Clínica, climatização, barbearia, hamburgueria e imobiliária: ilustrações desenhadas em código, sem fotos.
+- Clínica, climatização, barbearia, hamburgueria, imobiliária e oficina: ilustrações desenhadas em código, sem fotos.
 - Nenhuma imagem mostra clientes nem lugares reais.

@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Giro Alto · Oficina mecânica em Chapecó (exemplo)</title>
+<meta name="description" content="Página de exemplo feita pela Ironleaf: oficina mecânica com orçamento e agendamento pelo celular.">
+<meta name="theme-color" content="#0d0f11">
+<link rel="preload" href="assets/fontes/big-shoulders-stencil-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d0f11'/%3E%3Cpath d='M7 23A11 11 0 1 1 25 23' fill='none' stroke='%23f2eee6' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M22.5 9.5A11 11 0 0 1 25 23' fill='none' stroke='%23ff3b1f' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M16 18L24 10' stroke='%23ff6a13' stroke-width='3.4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='18' r='3' fill='%23f2eee6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="aviso-demo" id="avisoDemo">
+  <span>Exemplo criado pela Ironleaf · empresa fictícia</span>
+  <a href="https://ironleaf-76b.pages.dev/#comecar">Quero uma assim →</a>
+</div>
+
+<header class="topo">
+  <a class="marca" href="#inicio" aria-label="Giro Alto, início">
+    <svg class="marca__icone" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30A15 15 0 1 1 32 30" class="mi-arco"/><path d="M28.6 11.4A15 15 0 0 1 32 30" class="mi-zona"/><path d="M20 23L30.5 12.5" class="mi-ponteiro"/><circle cx="20" cy="23" r="3.6" class="mi-eixo"/></svg>
+    <span class="marca__txt"><b>GIRO ALTO</b><small>Oficina mecânica</small></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#servicos">Serviços</a>
+    <a href="#sintomas">Sintomas</a>
+    <a href="#orcamento">Orçamento</a>
+    <a href="#horarios">Horários</a>
+  </nav>
+  <a class="btn btn--laranja btn--peq" href="#orcamento">Orçamento</a>
+</header>
+
+<main>
+  <!-- 1. Abertura: conta-giros que acelera com a rolagem -->
+  <section class="abre" id="inicio">
+    <div class="abre__palco">
+      <div class="abre__riscos" aria-hidden="true"></div>
+      <div class="abre__grade" aria-hidden="true"></div>
+      <p class="abre__eco" aria-hidden="true">RPM</p>
+
+      <div class="abre__texto">
+        <p class="chip"><span class="chip__led" aria-hidden="true"></span>Oficina mecânica · Chapecó, SC</p>
+        <h1 class="abre__titulo">
+          <span class="t1">CONSERTO</span>
+          <span class="t2">SEM SUSTO.</span>
+        </h1>
+        <p class="abre__sub">Revisão, freio, suspensão, injeção e ar-condicionado. <strong>Você vê uma estimativa aqui e a gente só mexe no carro depois que você aprova.</strong></p>
+        <div class="abre__acoes">
+          <a class="btn btn--laranja" href="#orcamento">Fazer orçamento</a>
+          <a class="btn btn--linha" href="#servicos">Ver serviços</a>
+        </div>
+      </div>
+
+      <div class="painel-giro" aria-hidden="true">
+        <div class="painel-giro__placa">
+          <svg class="giro" id="giro" viewBox="0 -78 600 678">
+            <defs>
+              <linearGradient id="gBisel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9edf0"/><stop offset=".28" stop-color="#7d868e"/><stop offset=".5" stop-color="#2a2f34"/><stop offset=".72" stop-color="#a5adb4"/><stop offset="1" stop-color="#3a4046"/></linearGradient>
+              <radialGradient id="gFace" cx=".5" cy=".42" r=".62"><stop offset="0" stop-color="#22272c"/><stop offset=".7" stop-color="#111417"/><stop offset="1" stop-color="#07080a"/></radialGradient>
+              <radialGradient id="gEixo" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#f2f4f5"/><stop offset=".45" stop-color="#8a939b"/><stop offset="1" stop-color="#1b1f23"/></radialGradient>
+              <linearGradient id="gVidro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+            </defs>
+            <g id="giroLeds" class="leds"></g>
+            <circle cx="300" cy="300" r="296" fill="url(#gBisel)"/>
+            <circle cx="300" cy="300" r="280" fill="#060708"/>
+            <circle cx="300" cy="300" r="272" fill="url(#gFace)"/>
+            <path id="giroZona" class="zona" d=""/>
+            <g id="giroMarcas" class="marcas"></g>
+            <text x="300" y="392" class="giro__un">x1000 RPM</text>
+            <g class="lcd">
+              <rect x="222" y="414" width="156" height="54" rx="8"/>
+              <text x="300" y="456" id="giroLcd" class="lcd__txt">0000</text>
+            </g>
+            <g id="giroLuzes" class="luzes"></g>
+            <g id="giroPonteiro" class="ponteiro" transform="rotate(-135 300 300)">
+              <path d="M300 300 L293 290 L298.5 66 L300 54 L301.5 66 L307 290 Z M293 310 L300 346 L307 310 Z"/>
+            </g>
+            <circle cx="300" cy="300" r="34" fill="url(#gEixo)"/>
+            <circle cx="300" cy="300" r="13" fill="#0b0d0f"/>
+            <path d="M88 220 A220 220 0 0 1 420 98 A260 200 0 0 0 88 220 Z" fill="url(#gVidro)"/>
+          </svg>
+          <p class="balao" id="balao">Zona vermelha? <b>Traz pra cá.</b></p>
+        </div>
+      </div>
+
+      <p class="abre__role" aria-hidden="true"><span>Role para acelerar</span><i></i></p>
+      <div class="abre__listra" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- Faixa laranja com marcas de pneu -->
+  <div class="faixa" aria-hidden="true">
+    <div class="faixa__trilho" id="faixaTrilho"><span>REVISÃO ⬢ FREIO ⬢ SUSPENSÃO ⬢ ALINHAMENTO ⬢ BALANCEAMENTO ⬢ INJEÇÃO ⬢ AR-CONDICIONADO ⬢ EMBREAGEM ⬢&nbsp;</span><span>REVISÃO ⬢ FREIO ⬢ SUSPENSÃO ⬢ ALINHAMENTO ⬢ BALANCEAMENTO ⬢ INJEÇÃO ⬢ AR-CONDICIONADO ⬢ EMBREAGEM ⬢&nbsp;</span></div>
+    <svg class="pneu" id="pneu" viewBox="0 0 1600 260" preserveAspectRatio="none">
+      <defs>
+        <pattern id="banda" width="34" height="56" patternUnits="userSpaceOnUse">
+          <path d="M2 4 L16 4 L26 28 L16 52 L2 52 L12 28 Z" fill="#0b0b0b"/>
+          <path d="M22 0 L32 0 L32 8 L28 8 Z M22 56 L32 56 L32 48 L28 48 Z" fill="#0b0b0b"/>
+        </pattern>
+      </defs>
+      <g class="pneu__marca">
+        <path d="M-40 214 C 300 210, 520 150, 820 120 S 1400 40, 1660 30" stroke="url(#banda)" stroke-width="56" fill="none" opacity=".78"/>
+        <path d="M-40 250 C 300 246, 520 204, 820 186 S 1400 116, 1660 106" stroke="url(#banda)" stroke-width="56" fill="none" opacity=".62"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- 2. Serviços -->
+  <section class="secao servicos-sec" id="servicos">
+    <div class="cab">
+      <p class="rot">Serviços</p>
+      <h2 class="gigante"><span class="cortina">MÃO NA</span> <span class="cortina cortina--laranja">GRAXA.</span></h2>
+      <p class="cab__sub">Preço de partida em cada serviço. O valor final sai depois da avaliação, e você aprova antes de a gente começar.</p>
+    </div>
+    <ul class="placas" id="placas"></ul>
+  </section>
+
+  <!-- 3. Sintomas -->
+  <section class="secao sintomas-sec" id="sintomas">
+    <div class="cab">
+      <p class="rot">Sintomas</p>
+      <h2 class="gigante"><span class="cortina">O QUE</span> <span class="cortina cortina--laranja">PODE SER?</span></h2>
+      <p class="cab__sub">Toque no que o carro está fazendo. A gente conta o que costuma ser e quanto custa para começar.</p>
+    </div>
+    <div class="painel">
+      <div class="painel__luzes" id="painelLuzes" role="group" aria-label="Sintomas"></div>
+      <div class="painel__tela" id="painelTela" aria-live="polite">
+        <p class="tela__vazio">Toque num sintoma<span class="cursor" aria-hidden="true">_</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Freio por dentro (vista explodida) -->
+  <section class="planta" id="planta" aria-labelledby="plantaTit">
+    <div class="planta__palco">
+      <div class="planta__cab">
+        <p class="rot rot--azul">Por dentro</p>
+        <h2 class="medio" id="plantaTit">Freio, peça <span>por peça.</span></h2>
+        <p class="planta__sub">A gente desmonta, mostra o que está gasto e só troca o que precisa. <span class="so-mov">Role para abrir o freio.</span></p>
+      </div>
+      <div class="planta__desenho">
+        <svg id="explodido" class="explodido" viewBox="-560 -420 1120 680" aria-hidden="true"></svg>
+        <p class="planta__carimbo" aria-hidden="true">GIRO ALTO · FREIO DIANTEIRO · VISTA EXPLODIDA · ESC. LIVRE</p>
+      </div>
+      <ol class="legenda" id="legenda"></ol>
+    </div>
+  </section>
+
+  <!-- 5. Orçamento e agendamento -->
+  <section class="secao orc-sec" id="orcamento">
+    <div class="cab">
+      <p class="rot">Orçamento e agendamento</p>
+      <h2 class="gigante"><span class="cortina">ORÇA E AGENDA</span> <span class="cortina cortina--laranja">AQUI.</span></h2>
+      <p class="cab__sub">Cinco passos curtos. No fim, tudo vai pronto pelo WhatsApp.</p>
+    </div>
+
+    <div class="orc" id="orc" data-passo="1">
+      <ol class="passos-barra" aria-label="Passos do orçamento">
+        <li><button type="button" data-ir="1" aria-current="step"><b>1</b><span>Sintoma</span></button></li>
+        <li><button type="button" data-ir="2" disabled><b>2</b><span>Carro</span></button></li>
+        <li><button type="button" data-ir="3" disabled><b>3</b><span>Serviços</span></button></li>
+        <li><button type="button" data-ir="4" disabled><b>4</b><span>Dia e hora</span></button></li>
+        <li><button type="button" data-ir="5" disabled><b>5</b><span>Enviar</span></button></li>
+      </ol>
+
+      <form class="orc__form" id="formOrc" novalidate>
+        <fieldset class="etapa" data-etapa="1">
+          <legend tabindex="-1">O que o carro está fazendo?</legend>
+          <p class="etapa__dica">Opcional. Marque um ou mais, ou siga direto.</p>
+          <div class="sints" id="opSintomas"></div>
+          <div class="sugestao" id="sugestao" hidden>
+            <p><b>Vale olhar:</b> <span id="sugestaoTxt"></span></p>
+            <p class="sugestao__nota">Já deixamos marcado no passo 3. Você pode mudar.</p>
+          </div>
+          <div class="campo">
+            <label for="relato">Quer contar com suas palavras? <small>(opcional)</small></label>
+            <input id="relato" name="relato" maxlength="120" placeholder="Ex.: chia quando freio de manhã" autocomplete="off">
+          </div>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="2" hidden>
+          <legend tabindex="-1">Qual é o carro?</legend>
+          <div class="tipos" id="opTipos" role="radiogroup" aria-label="Tipo do carro"></div>
+          <div class="campos">
+            <div class="campo campo--largo">
+              <label for="modelo">Modelo</label>
+              <input id="modelo" name="modelo" maxlength="40" placeholder="Ex.: marca e modelo do carro" autocomplete="off">
+            </div>
+            <div class="campo">
+              <label for="ano">Ano</label>
+              <input id="ano" name="ano" inputmode="numeric" maxlength="4" placeholder="Ex.: 2018" autocomplete="off">
+            </div>
+            <div class="campo">
+              <label for="km">Quilometragem <small>(opcional)</small></label>
+              <input id="km" name="km" inputmode="numeric" maxlength="9" placeholder="Ex.: 85.000" autocomplete="off">
+            </div>
+          </div>
+          <p class="erro" id="erro2" role="alert"></p>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="3" hidden>
+          <legend tabindex="-1">Quais serviços?</legend>
+          <p class="etapa__dica" id="dica3">Pode escolher mais de um. Na dúvida, marque o diagnóstico.</p>
+          <div class="servs" id="opServicos"></div>
+          <div class="estim" aria-live="polite">
+            <p class="estim__rot">Estimativa</p>
+            <p class="estim__valor" id="estimValor">escolha um serviço</p>
+            <p class="estim__nota">Estimativa; o valor final sai depois da avaliação.</p>
+          </div>
+          <p class="erro" id="erro3" role="alert"></p>
+        </fieldset>
+
+        <div class="etapa" data-etapa="4" hidden>
+          <fieldset>
+            <legend tabindex="-1">Que dia você deixa o carro?</legend>
+            <p class="etapa__dica">Domingo fechado. Sábado só de manhã.</p>
+            <div class="dias" id="opDias"></div>
+          </fieldset>
+          <fieldset class="horas-campo">
+            <legend>Que horas?</legend>
+            <div class="horas" id="opHoras"><p class="horas__vazio">Escolha um dia primeiro.</p></div>
+          </fieldset>
+          <label class="leva">
+            <input type="checkbox" id="levaBusca" name="leva">
+            <span class="leva__cara">
+              <span class="leva__chave" aria-hidden="true"></span>
+              <span><b>Levar e buscar</b><small>A gente busca o carro e devolve pronto. Endereço e taxa a gente combina no WhatsApp.</small></span>
+            </span>
+          </label>
+          <p class="erro" id="erro4" role="alert"></p>
+        </div>
+
+        <div class="etapa" data-etapa="5" hidden>
+          <h3 class="etapa__tit" tabindex="-1" id="tit5">Quase lá. Como você se chama?</h3>
+          <div class="campo">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" autocomplete="given-name" placeholder="Ex.: Juliana" maxlength="40">
+          </div>
+          <p class="erro" id="erro5" role="alert"></p>
+          <p class="etapa__dica">Confira a ordem de serviço. A oficina confirma o horário pelo WhatsApp.</p>
+        </div>
+
+        <div class="orc__nav">
+          <button class="btn btn--linha" type="button" id="voltar" hidden><span aria-hidden="true">←</span> Voltar</button>
+          <button class="btn btn--laranja btn--larga" type="submit" id="seguir">Continuar →</button>
+        </div>
+      </form>
+
+      <aside class="os" id="os" aria-labelledby="osTit">
+        <div class="os__clipe" aria-hidden="true"></div>
+        <div class="os__papel">
+          <div class="os__topo">
+            <h3 id="osTit">Ordem de serviço</h3>
+            <span class="os__n" aria-hidden="true">Nº&nbsp;0001</span>
+          </div>
+          <dl class="os__lista">
+            <div><dt>Carro</dt><dd id="oCarro">—</dd></div>
+            <div><dt>Sintomas</dt><dd id="oSint">—</dd></div>
+            <div><dt>Serviços</dt><dd id="oServ">—</dd></div>
+            <div><dt>Dia</dt><dd id="oDia">—</dd></div>
+            <div><dt>Horário</dt><dd id="oHora">—</dd></div>
+            <div><dt>Levar e buscar</dt><dd id="oLeva">não</dd></div>
+            <div><dt>Nome</dt><dd id="oNome">—</dd></div>
+          </dl>
+          <div class="os__total">
+            <span>Estimativa</span>
+            <b id="oTotal">—</b>
+            <small>Estimativa; o valor final sai depois da avaliação.</small>
+          </div>
+          <p class="os__carimbo" aria-hidden="true">ORÇAMENTO</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 6. Como funciona -->
+  <section class="secao como-sec" id="como">
+    <svg class="engrenagens" id="engrenagens" viewBox="0 0 900 900" aria-hidden="true"></svg>
+    <div class="cab">
+      <p class="rot">Como funciona</p>
+      <h2 class="gigante"><span class="cortina">DO PORTÃO</span> <span class="cortina cortina--laranja">À ENTREGA.</span></h2>
+    </div>
+    <ol class="como">
+      <li>
+        <span class="como__n">01</span>
+        <h3>Agenda</h3>
+        <p>Você escolhe o dia aqui na página e deixa o carro no horário. Ou a gente busca.</p>
+      </li>
+      <li>
+        <span class="como__n">02</span>
+        <h3>Avaliação</h3>
+        <p>O mecânico olha o carro, acha a causa e manda foto ou vídeo pelo WhatsApp.</p>
+      </li>
+      <li>
+        <span class="como__n">03</span>
+        <h3>Aprovação</h3>
+        <p>Você recebe o orçamento fechado e decide. Sem o seu ok, ninguém mexe.</p>
+      </li>
+      <li>
+        <span class="como__n">04</span>
+        <h3>Entrega</h3>
+        <p>Carro pronto, peça velha separada para você ver e um resumo do que foi feito.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- 7. Horários -->
+  <section class="secao horarios-sec" id="horarios">
+    <div class="horarios">
+      <div class="sinal" id="sinal" aria-live="polite">
+        <span class="sinal__giroflex" aria-hidden="true"><i></i></span>
+        <span class="sinal__txt" id="sinalTxt">ABERTA</span>
+        <span class="sinal__sub" id="sinalSub">agora</span>
+      </div>
+      <div class="horarios__tabela">
+        <p class="rot">Horários</p>
+        <h2 class="medio">Quando o portão abre</h2>
+        <dl class="tabela">
+          <div><dt>Segunda a sexta</dt><dd>7h30 às 18h</dd></div>
+          <div><dt>Sábado</dt><dd>7h30 às 12h</dd></div>
+          <div class="tabela__fechado"><dt>Domingo</dt><dd>Fechado</dd></div>
+        </dl>
+        <p class="horarios__nota">Chapecó, SC. Combine o endereço pelo WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Chamada final -->
+  <section class="fim" id="fim">
+    <div class="fim__listra" aria-hidden="true"></div>
+    <p class="fim__gigante" aria-hidden="true"><span>NÃO ESPERA</span><span>PIORAR.</span></p>
+    <div class="fim__caixa">
+      <h2>Barulho estranho, luz no painel ou revisão atrasada?</h2>
+      <p>Faça o orçamento agora. Leva dois minutos.</p>
+      <div class="fim__acoes">
+        <a class="btn btn--laranja btn--grande" href="#orcamento">Fazer orçamento</a>
+        <button class="btn btn--linha btn--grande" type="button" id="fimWhats">Chamar no WhatsApp</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__linha">
+    <a class="marca" href="#inicio" aria-label="Giro Alto, início">
+      <svg class="marca__icone" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30A15 15 0 1 1 32 30" class="mi-arco"/><path d="M28.6 11.4A15 15 0 0 1 32 30" class="mi-zona"/><path d="M20 23L30.5 12.5" class="mi-ponteiro"/><circle cx="20" cy="23" r="3.6" class="mi-eixo"/></svg>
+      <span class="marca__txt"><b>GIRO ALTO</b><small>Oficina mecânica</small></span>
+    </a>
+    <p>Carros de passeio · Chapecó, SC · Fechado aos domingos</p>
+  </div>
+  <div class="rodape__linha rodape__linha--fim">
+    <p>Página de exemplo feita pela Ironleaf Software. A Giro Alto é uma empresa fictícia.</p>
+    <a href="../">← Ver todos os exemplos</a>
+  </div>
+</footer>
+
+<button class="whats-flut" type="button" id="whatsFlut" aria-label="Falar com a oficina pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</button>
+
+<dialog class="modal" id="modal" aria-labelledby="modalTit">
+  <div class="modal__corpo">
+    <p class="modal__tag">Demonstração</p>
+    <h2 id="modalTit">Na página real, isto abre o WhatsApp da empresa com esta mensagem:</h2>
+    <div class="bolha" id="mensagem"></div>
+    <p class="modal__nota">Nada foi enviado. Esta é uma página de exemplo.</p>
+    <div class="modal__acoes">
+      <a class="btn btn--laranja" href="https://ironleaf-76b.pages.dev/#comecar">Quero uma página assim</a>
+      <button class="btn btn--linha" type="button" id="fecharModal">Fechar</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
