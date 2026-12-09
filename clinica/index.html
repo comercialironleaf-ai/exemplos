@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Velá Estética · Exemplo de landing page da Ironleaf</title>
+  <meta name="description" content="Página de exemplo da Ironleaf: estética facial e corporal com agenda online. Empresa fictícia.">
+  <meta name="theme-color" content="#f4ede4">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2232%22 fill=%22%232f3a2a%22/%3E%3Ctext x=%2232%22 y=%2244%22 font-family=%22Georgia%22 font-style=%22italic%22 font-size=%2236%22 text-anchor=%22middle%22 fill=%22%23e8c4b4%22%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fontes/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fontes/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div class="demo" role="note">
+    <span>Exemplo criado pela Ironleaf · empresa fictícia</span>
+    <a href="https://ironleaf-76b.pages.dev/#comecar">Quero uma assim →</a>
+  </div>
+
+  <header class="topo" id="topo">
+    <a class="marca" href="#inicio" aria-label="Velá Estética, início">
+      <span class="marca__nome">Velá</span><span class="marca__sub">estética</span>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#visita">Sua visita</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn--escuro btn--peq" href="#agenda">Agendar</a>
+  </header>
+
+  <main id="inicio">
+    <!-- 1. Abertura -->
+    <section class="abre">
+      <div class="abre__txt">
+        <p class="sobre">Estética facial e corporal · Chapecó, SC</p>
+        <h1 class="titulo">Pele em paz,<br><em>agenda</em> sem espera.</h1>
+        <p class="abre__lead">Escolha o tratamento, veja os horários livres e marque aqui mesmo. Leva menos de um minuto e não precisa esperar resposta.</p>
+        <div class="abre__acoes">
+          <a class="btn btn--escuro" href="#agenda">Ver horários livres</a>
+          <button class="btn btn--linha" type="button" data-zap="Olá, Velá Estética! Gostaria de tirar uma dúvida sobre os tratamentos.">Falar no WhatsApp</button>
+        </div>
+      </div>
+
+      <div class="abre__arte" aria-hidden="true">
+        <div class="arco arco--grande"></div>
+        <div class="arco arco--peq"></div>
+        <svg class="ramo" viewBox="0 0 420 260" fill="none">
+          <path class="ramo__haste" d="M8 236 C 90 210, 170 150, 236 104 S 360 30, 412 16" />
+          <g class="ramo__folhas">
+            <path d="M60 220 c 6 -26 26 -40 52 -44 c -6 26 -26 40 -52 44z" />
+            <path d="M84 210 c 22 12 34 32 34 58 c -22 -12 -34 -32 -34 -58z" transform="rotate(-62 84 210)" />
+            <path d="M130 184 c 4 -28 24 -44 52 -50 c -4 28 -24 44 -52 50z" />
+            <path d="M156 168 c 24 10 38 30 40 56 c -24 -10 -38 -30 -40 -56z" transform="rotate(-58 156 168)" />
+            <path d="M206 126 c 2 -28 20 -46 48 -54 c -2 28 -20 46 -48 54z" />
+            <path d="M232 110 c 24 8 40 26 44 52 c -24 -8 -40 -26 -44 -52z" transform="rotate(-50 232 110)" />
+            <path d="M282 72 c 0 -26 16 -44 42 -54 c 0 26 -16 44 -42 54z" />
+            <path d="M306 60 c 22 6 38 22 44 46 c -22 -6 -38 -22 -44 -46z" transform="rotate(-44 306 60)" />
+            <path d="M354 36 c 0 -22 14 -36 36 -44 c 0 22 -14 36 -36 44z" />
+          </g>
+          <circle class="ramo__fruto" cx="190" cy="150" r="9" />
+          <circle class="ramo__fruto" cx="268" cy="96" r="7" />
+        </svg>
+        <svg class="selo" viewBox="0 0 200 200">
+          <defs><path id="circulo" d="M100 100 m -74 0 a 74 74 0 1 1 148 0 a 74 74 0 1 1 -148 0" /></defs>
+          <text textLength="462" lengthAdjust="spacing"><textPath href="#circulo" textLength="462" lengthAdjust="spacing">agende online · sem espera · agende online · sem espera ·</textPath></text>
+        </svg>
+      </div>
+
+      <a class="livre" href="#agenda" id="proximoLivre">
+        <span class="livre__ponto"></span>
+        <span class="livre__txt"><small>Próximo horário livre</small><strong>calculando…</strong></span>
+        <span class="livre__seta">→</span>
+      </a>
+    </section>
+
+    <!-- faixa de tratamentos -->
+    <div class="fita" aria-hidden="true">
+      <div class="fita__trilho">
+        <span>Limpeza de pele</span><i></i><span>Peeling suave</span><i></i><span>Drenagem linfática</span><i></i><span>Massagem relaxante</span><i></i>
+        <span>Limpeza de pele</span><i></i><span>Peeling suave</span><i></i><span>Drenagem linfática</span><i></i><span>Massagem relaxante</span><i></i>
+      </div>
+    </div>
+
+    <!-- 2. Tratamentos -->
+    <section class="secao" id="tratamentos">
+      <div class="cab revela">
+        <p class="sobre">Tratamentos</p>
+        <h2 class="h2">Quatro cuidados, <em>um de cada vez.</em></h2>
+        <p class="cab__lead">Cada sessão tem tempo certo e começa no horário marcado.</p>
+      </div>
+      <div class="cartoes" id="cartoes"><!-- montado pelo app.js --></div>
+    </section>
+
+    <!-- 3. Sua visita -->
+    <section class="secao visita" id="visita">
+      <div class="cab revela">
+        <p class="sobre">Sua visita</p>
+        <h2 class="h2">Do clique à poltrona, <em>sem ligação.</em></h2>
+      </div>
+      <ol class="passos">
+        <li class="revela"><span class="passos__n">I</span><h3>Você marca aqui</h3><p>Escolhe o tratamento, o dia e o horário que estão livres de verdade.</p></li>
+        <li class="revela"><span class="passos__n">II</span><h3>Recebe a confirmação</h3><p>O resumo aparece na hora. Dá para salvar na agenda do celular.</p></li>
+        <li class="revela"><span class="passos__n">III</span><h3>Chega e relaxa</h3><p>A sala já está pronta para você. Sem fila, sem espera.</p></li>
+      </ol>
+    </section>
+
+    <!-- 4. Agenda online -->
+    <section class="agenda" id="agenda">
+      <div class="agenda__luz" aria-hidden="true"></div>
+      <div class="cab cab--claro revela">
+        <p class="sobre">Agenda online</p>
+        <h2 class="h2">Marque seu horário <em>agora.</em></h2>
+        <p class="cab__lead">Quatro escolhas rápidas. O horário fica guardado para você.</p>
+      </div>
+
+      <div class="painel revela">
+        <aside class="resumo" aria-live="polite">
+          <p class="resumo__tit">Seu horário</p>
+          <dl>
+            <div><dt>Tratamento</dt><dd data-r="trat">—</dd></div>
+            <div><dt>Dia</dt><dd data-r="dia">—</dd></div>
+            <div><dt>Horário</dt><dd data-r="hora">—</dd></div>
+            <div><dt>Nome</dt><dd data-r="nome">—</dd></div>
+          </dl>
+          <p class="resumo__nota">Na página real, o horário entra direto no Google Agenda da clínica.</p>
+        </aside>
+
+        <form class="fluxo" id="fluxo" novalidate>
+          <fieldset class="etapa" data-etapa="1">
+            <legend><span class="etapa__n">1</span> Tratamento</legend>
+            <div class="opcoes opcoes--trat" id="optTrat"></div>
+          </fieldset>
+
+          <fieldset class="etapa" data-etapa="2" disabled>
+            <legend><span class="etapa__n">2</span> Dia</legend>
+            <div class="opcoes opcoes--dia" id="optDia"></div>
+          </fieldset>
+
+          <fieldset class="etapa" data-etapa="3" disabled>
+            <legend><span class="etapa__n">3</span> Horário <small id="legHora"></small></legend>
+            <div class="opcoes opcoes--hora" id="optHora"><p class="vazio">Escolha um dia para ver os horários.</p></div>
+          </fieldset>
+
+          <fieldset class="etapa" data-etapa="4" disabled>
+            <legend><span class="etapa__n">4</span> Seus dados</legend>
+            <div class="campos">
+              <label class="campo">
+                <span>Nome</span>
+                <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" required>
+                <em class="erro" id="erroNome"></em>
+              </label>
+              <label class="campo">
+                <span>Celular com DDD</span>
+                <input id="cel" name="cel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(49) 99999-9999" required>
+                <em class="erro" id="erroCel"></em>
+              </label>
+            </div>
+            <button class="btn btn--claro btn--largo" type="submit">Confirmar horário</button>
+          </fieldset>
+        </form>
+
+        <div class="feito" id="feito" hidden tabindex="-1">
+          <svg class="feito__ok" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" /><path d="M20 33 l9 9 l16 -19" /></svg>
+          <p class="sobre">Horário reservado</p>
+          <h3 class="feito__tit">Até <em id="fDia">—</em>, <span id="fNome">—</span>.</h3>
+          <ul class="feito__lista">
+            <li><span>Tratamento</span><strong id="fTrat">—</strong></li>
+            <li><span>Quando</span><strong id="fQuando">—</strong></li>
+            <li><span>Duração</span><strong id="fDur">—</strong></li>
+            <li><span>Celular</span><strong id="fCel">—</strong></li>
+          </ul>
+          <div class="feito__acoes">
+            <button class="btn btn--claro" type="button" id="avisar">Avisar no WhatsApp</button>
+            <button class="btn btn--linha-clara" type="button" id="ics">Salvar na minha agenda</button>
+          </div>
+          <button class="feito__outro" type="button" id="outro">Marcar outro horário</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Dúvidas -->
+    <section class="secao duvidas" id="duvidas">
+      <div class="cab revela">
+        <p class="sobre">Dúvidas</p>
+        <h2 class="h2">Antes de <em>marcar.</em></h2>
+      </div>
+      <div class="perguntas">
+        <details class="revela">
+          <summary>Posso remarcar ou cancelar?</summary>
+          <p>Pode. Avise pelo WhatsApp com pelo menos um dia de antecedência e a gente encontra outro horário.</p>
+        </details>
+        <details class="revela">
+          <summary>Como faço o pagamento?</summary>
+          <p>Na clínica, no dia do atendimento, por Pix ou cartão.</p>
+        </details>
+        <details class="revela">
+          <summary>Onde fica a clínica?</summary>
+          <p>No centro de Chapecó, SC. O endereço completo vai junto com a confirmação do horário.</p>
+        </details>
+        <details class="revela">
+          <summary>Preciso levar alguma coisa?</summary>
+          <p>Não. Para tratamentos de pele, venha sem maquiagem se puder. O resto fica com a gente.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- 6. Chamada final -->
+    <section class="final">
+      <div class="final__arco" aria-hidden="true"></div>
+      <h2 class="final__tit revela">Um horário <em>só seu</em> está livre.</h2>
+      <a class="btn btn--escuro revela" href="#agenda">Escolher meu horário</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__marca"><span class="marca__nome">Velá</span><span class="marca__sub">estética</span></div>
+    <p>Página de exemplo feita pela Ironleaf Software. A Velá Estética é uma empresa fictícia.</p>
+    <a href="../">← Ver todos os exemplos</a>
+  </footer>
+
+  <dialog class="zap" id="zap" aria-labelledby="zapTit">
+    <form method="dialog" class="zap__caixa">
+      <p class="zap__tag">Demonstração</p>
+      <h3 id="zapTit">Na página real, isto abre o WhatsApp da empresa com esta mensagem:</h3>
+      <div class="zap__bolha"><p id="zapMsg"></p><span class="zap__hora" id="zapHora"></span></div>
+      <div class="zap__acoes">
+        <button class="btn btn--escuro" type="button" id="zapCopiar">Copiar mensagem</button>
+        <button class="btn btn--linha" value="fechar">Fechar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

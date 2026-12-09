@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quintal Vet · Clínica veterinária, banho e tosa em Chapecó (exemplo)</title>
+<meta name="description" content="Página de exemplo feita pela Ironleaf Software: clínica veterinária fictícia com agendamento online e lembrete de vacina.">
+<meta name="theme-color" content="#0f5552">
+<link rel="preload" href="assets/fontes/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/cao-amarelo.webp" as="image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230f5552'/%3E%3Cg fill='%23f6b81e'%3E%3Cellipse cx='32' cy='40' rx='11' ry='9'/%3E%3Ccircle cx='19' cy='27' r='5'/%3E%3Ccircle cx='27' cy='19' r='5'/%3E%3Ccircle cx='37' cy='19' r='5'/%3E%3Ccircle cx='45' cy='27' r='5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="demo-faixa" role="note">
+  <span>Exemplo criado pela Ironleaf · empresa fictícia</span>
+  <a href="https://ironleaf-76b.pages.dev/#comecar">Quero uma assim →</a>
+</div>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Quintal Vet, início">
+    <svg class="marca__icone" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18"/><g><ellipse cx="32" cy="40" rx="11" ry="9"/><circle cx="19" cy="27" r="5"/><circle cx="27" cy="19" r="5"/><circle cx="37" cy="19" r="5"/><circle cx="45" cy="27" r="5"/></g></svg>
+    <span>Quintal<b>Vet</b></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#servicos">Serviços</a>
+    <a href="#vacina">Vacinas</a>
+    <a href="#horarios">Horários</a>
+  </nav>
+  <a class="btn btn--escuro btn--peq" href="#agendar">Agendar</a>
+</header>
+
+<main id="inicio">
+
+  <!-- Abertura -->
+  <section class="abertura">
+    <div class="abertura__texto">
+      <p class="selo-local"><i aria-hidden="true"></i> Chapecó, SC · cães e gatos</p>
+      <h1>Banho, tosa e consulta no mesmo <em>quintal</em>.</h1>
+      <p class="abertura__sub">Clínica veterinária com banho e tosa. Escolha o serviço, o dia e o turno aqui mesmo, em menos de um minuto. Sem esperar resposta no WhatsApp.</p>
+      <div class="acoes">
+        <a class="btn btn--escuro" href="#agendar">Agendar horário</a>
+        <button class="btn btn--claro" type="button" data-zap="Olá! Vim pelo site da Quintal Vet e quero tirar uma dúvida.">Falar no WhatsApp</button>
+      </div>
+      <ul class="fatos" aria-label="O que tem aqui">
+        <li><b>Banho e tosa</b><span>com hora marcada</span></li>
+        <li><b>Consultas</b><span>e vacinas</span></li>
+        <li><b>Lembrete</b><span>da próxima vacina</span></li>
+      </ul>
+    </div>
+
+    <div class="abertura__foto">
+      <div class="blob">
+        <img src="assets/img/cao-amarelo.webp" width="1067" height="1600" alt="Cachorro preto e branco sentado, feliz, sobre fundo amarelo">
+      </div>
+      <div class="flutua flutua--agenda" aria-hidden="true">
+        <span class="flutua__ic">✓</span>
+        <span><small>Agenda aberta</small><b id="proximoDia">próximo dia útil</b></span>
+      </div>
+      <div class="flutua flutua--banho" aria-hidden="true">
+        <span class="bolhas"><i></i><i></i><i></i></span>
+        <b>Banho tomado!</b>
+      </div>
+      <svg class="pegadas" viewBox="0 0 220 120" aria-hidden="true"><use href="#pata" x="0" y="70" width="34" height="34"/><use href="#pata" x="60" y="40" width="34" height="34"/><use href="#pata" x="120" y="62" width="34" height="34"/><use href="#pata" x="180" y="28" width="34" height="34"/></svg>
+    </div>
+  </section>
+
+  <div class="faixa-rola" aria-hidden="true">
+    <div class="faixa-rola__trilho">
+      <span>Banho</span><span>Tosa</span><span>Consulta</span><span>Vacina</span><span>Vermífugo</span><span>Hidratação</span><span>Corte de unhas</span>
+      <span>Banho</span><span>Tosa</span><span>Consulta</span><span>Vacina</span><span>Vermífugo</span><span>Hidratação</span><span>Corte de unhas</span>
+    </div>
+  </div>
+
+  <!-- Serviços -->
+  <section class="servicos" id="servicos">
+    <div class="cab">
+      <p class="sobre">Serviços</p>
+      <h2>Tudo o que o seu pet precisa, sem correria.</h2>
+    </div>
+    <div class="cartoes">
+      <article class="cartao surge">
+        <div class="cartao__foto"><img src="assets/img/tosa.webp" width="1600" height="1067" loading="lazy" alt="Cachorrinho branco tendo o pelo aparado com tesoura"></div>
+        <div class="cartao__corpo">
+          <h3>Banho e tosa</h3>
+          <p>Banho com produto certo para cada pelagem, secagem com calma e tosa na tesoura ou na máquina.</p>
+          <div class="cartao__pe"><span>a partir de <b>R$ 60</b></span><a href="#agendar" data-servico="Banho e tosa">Agendar →</a></div>
+        </div>
+      </article>
+      <article class="cartao surge">
+        <div class="cartao__foto"><img src="assets/img/gato-consulta.webp" width="1067" height="1600" loading="lazy" alt="Gato branco sendo examinado por veterinário de luvas"></div>
+        <div class="cartao__corpo">
+          <h3>Consultas</h3>
+          <p>Check-up, primeira consulta de filhote e acompanhamento. Gatos atendidos em horário separado, com menos barulho.</p>
+          <div class="cartao__pe"><span>a partir de <b>R$ 150</b></span><a href="#agendar" data-servico="Consulta">Agendar →</a></div>
+        </div>
+      </article>
+      <article class="cartao cartao--laranja surge">
+        <div class="cartao__foto"><img src="assets/img/filhote.webp" width="1084" height="1600" loading="lazy" alt="Filhote de corgi sentado sobre fundo laranja"></div>
+        <div class="cartao__corpo">
+          <h3>Vacinas</h3>
+          <p>Vacinas de cães e gatos com carteirinha em dia. A gente avisa quando chegar a hora da próxima dose.</p>
+          <div class="cartao__pe"><span>a partir de <b>R$ 90</b></span><a href="#vacina">Calcular a próxima →</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Agendamento -->
+  <section class="agendar" id="agendar">
+    <div class="agendar__lado">
+      <p class="sobre sobre--claro">Agendamento online</p>
+      <h2>Marque em quatro toques.</h2>
+      <p>O horário escolhido cai direto na agenda da equipe. Você recebe a confirmação e não precisa ficar esperando alguém responder.</p>
+      <ol class="mini-passos" aria-hidden="true">
+        <li>Seu pet</li><li>Serviço</li><li>Dia e turno</li><li>Seus dados</li>
+      </ol>
+      <svg class="agendar__pata" viewBox="0 0 64 64" aria-hidden="true"><use href="#pata"/></svg>
+    </div>
+
+    <div class="agenda" id="agenda">
+      <div class="agenda__barra" aria-hidden="true"><i id="agendaProg"></i></div>
+      <form id="formAgenda" novalidate>
+
+        <fieldset class="etapa ativa" data-etapa="1">
+          <legend><span>1/4</span> Quem vem?</legend>
+          <div class="opcoes opcoes--2" role="radiogroup" aria-label="Espécie">
+            <label class="opcao opcao--grande"><input type="radio" name="especie" value="Cão" required><span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14c0-4 3-6 6-5l4 3h8l4-3c3-1 6 1 6 5v10c0 9-6 15-14 15S10 33 10 24z" /><circle cx="19" cy="23" r="2"/><circle cx="29" cy="23" r="2"/><path d="M21 30q3 3 6 0" fill="none" stroke-width="2"/></svg>Cão</span></label>
+            <label class="opcao opcao--grande"><input type="radio" name="especie" value="Gato"><span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 8l8 8h12l8-8v18c0 9-6 14-14 14S10 35 10 26z"/><circle cx="19" cy="24" r="2"/><circle cx="29" cy="24" r="2"/><path d="M22 30h4" fill="none" stroke-width="2"/></svg>Gato</span></label>
+          </div>
+          <div class="grupo" id="grupoPorte">
+            <p class="rotulo">Porte</p>
+            <div class="opcoes opcoes--3" role="radiogroup" aria-label="Porte">
+              <label class="opcao"><input type="radio" name="porte" value="Pequeno"><span>Pequeno<small>até 10 kg</small></span></label>
+              <label class="opcao"><input type="radio" name="porte" value="Médio"><span>Médio<small>10 a 25 kg</small></span></label>
+              <label class="opcao"><input type="radio" name="porte" value="Grande"><span>Grande<small>mais de 25 kg</small></span></label>
+            </div>
+          </div>
+          <label class="campo"><span class="rotulo">Nome do pet</span><input type="text" name="pet" autocomplete="off" maxlength="30" placeholder="Ex.: Paçoca" required></label>
+          <p class="erro" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="2">
+          <legend><span>2/4</span> Qual serviço?</legend>
+          <div class="opcoes opcoes--lista" role="radiogroup" aria-label="Serviço">
+            <label class="opcao"><input type="radio" name="servico" value="Banho"><span>Banho<small>lavagem, secagem e perfume suave</small></span></label>
+            <label class="opcao"><input type="radio" name="servico" value="Banho e tosa"><span>Banho e tosa<small>banho completo com tosa higiênica ou geral</small></span></label>
+            <label class="opcao"><input type="radio" name="servico" value="Consulta"><span>Consulta<small>check-up ou queixa específica</small></span></label>
+            <label class="opcao"><input type="radio" name="servico" value="Vacina"><span>Vacina<small>aplicação com carteirinha atualizada</small></span></label>
+          </div>
+          <p class="erro" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="3">
+          <legend><span>3/4</span> Quando fica bom?</legend>
+          <p class="rotulo">Dia</p>
+          <div class="dias" id="dias" role="radiogroup" aria-label="Dia"></div>
+          <p class="rotulo">Turno</p>
+          <div class="opcoes opcoes--2" role="radiogroup" aria-label="Turno">
+            <label class="opcao"><input type="radio" name="turno" value="Manhã"><span>Manhã<small>8h às 12h</small></span></label>
+            <label class="opcao"><input type="radio" name="turno" value="Tarde"><span>Tarde<small>13h às 19h</small></span></label>
+          </div>
+          <p class="erro" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="4">
+          <legend><span>4/4</span> Para quem a gente confirma?</legend>
+          <label class="campo"><span class="rotulo">Seu nome</span><input type="text" name="tutor" autocomplete="name" maxlength="60" placeholder="Nome e sobrenome"></label>
+          <label class="campo"><span class="rotulo">Celular com DDD</span><input type="tel" name="celular" inputmode="numeric" autocomplete="tel-national" placeholder="(49) 9 0000-0000" maxlength="16"></label>
+          <p class="nota">Usamos o celular só para confirmar o horário.</p>
+          <p class="erro" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="agenda__nav" id="agendaNav">
+          <button type="button" class="btn btn--linha" id="voltar" hidden>Voltar</button>
+          <button type="submit" class="btn btn--escuro" id="avancar">Continuar</button>
+        </div>
+      </form>
+
+      <div class="confirma" id="confirma" hidden tabindex="-1">
+        <div class="confirma__selo" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>
+        <h3>Pedido de horário recebido!</h3>
+        <p class="confirma__sub" id="confirmaSub"></p>
+        <dl class="resumo" id="resumo"></dl>
+        <div class="acoes acoes--col">
+          <button class="btn btn--zap" type="button" id="zapConfirma"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8.9-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.4 10.6 10.6 0 0 0 4.1 3.6c1.5.6 2.1.7 2.9.6a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"/></svg>Enviar resumo pelo WhatsApp</button>
+          <button class="btn btn--linha" type="button" id="novoAgendamento">Fazer outro agendamento</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lembrete de vacina -->
+  <section class="vacina" id="vacina">
+    <div class="vacina__form">
+      <p class="sobre">Lembrete de vacina</p>
+      <h2>Quando é a próxima dose?</h2>
+      <p>Informe a data da última vacina anual e veja quando o reforço vence.</p>
+      <form id="formVacina" novalidate>
+        <label class="campo"><span class="rotulo">Nome do pet</span><input type="text" name="petVac" maxlength="30" placeholder="Ex.: Mel" autocomplete="off"></label>
+        <label class="campo"><span class="rotulo">Data da última vacina</span><input type="date" name="ultima" id="ultima"></label>
+        <p class="erro" aria-live="polite"></p>
+        <button class="btn btn--escuro" type="submit">Calcular a próxima dose</button>
+      </form>
+    </div>
+
+    <div class="vacina__resultado">
+      <div class="celular" aria-live="polite">
+        <div class="celular__topo"><span class="celular__av" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#pata"/></svg></span><span><b>Quintal Vet</b><small>mensagem automática</small></span></div>
+        <div class="celular__tela" id="vacTela">
+          <p class="celular__vazio">Preencha ao lado para ver o lembrete que o tutor receberia.</p>
+        </div>
+      </div>
+      <p class="vacina__nota">Na versão real, o tutor recebe este lembrete pelo WhatsApp uma semana antes da data, sem ninguém da clínica precisar lembrar de mandar.</p>
+    </div>
+  </section>
+
+  <!-- Horários e emergência -->
+  <section class="info" id="horarios">
+    <div class="horario surge">
+      <div class="horario__cab">
+        <h2>Horário de atendimento</h2>
+        <span class="status" id="statusAberto">…</span>
+      </div>
+      <ul class="horas" id="horas">
+        <li data-dias="1,2,3,4,5"><span>Segunda a sexta</span><b>8h às 19h</b></li>
+        <li data-dias="6"><span>Sábado</span><b>8h às 13h</b></li>
+        <li data-dias="0"><span>Domingo e feriados</span><b>fechado</b></li>
+      </ul>
+      <p class="nota">Banho e tosa com hora marcada. Consultas por ordem de agendamento.</p>
+    </div>
+    <div class="emergencia surge">
+      <span class="emergencia__ic" aria-hidden="true">!</span>
+      <h2>Emergência? Ligue antes de vir.</h2>
+      <p>Assim a equipe já separa a sala e prepara o atendimento enquanto você está a caminho.</p>
+      <button class="btn btn--amarelo" type="button" id="ligar">Ligar para a clínica</button>
+    </div>
+  </section>
+
+  <section class="final">
+    <h2>O seu pet merece um quintal assim.</h2>
+    <a class="btn btn--escuro" href="#agendar">Agendar agora</a>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__linha">
+    <a class="marca marca--rodape" href="#inicio"><svg class="marca__icone" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18"/><g><ellipse cx="32" cy="40" rx="11" ry="9"/><circle cx="19" cy="27" r="5"/><circle cx="27" cy="19" r="5"/><circle cx="37" cy="19" r="5"/><circle cx="45" cy="27" r="5"/></g></svg><span>Quintal<b>Vet</b></span></a>
+    <p>Página de exemplo feita pela Ironleaf Software. A Quintal Vet é uma empresa fictícia.</p>
+    <a href="../">← Ver todos os exemplos</a>
+  </div>
+  <p class="creditos">Fotos: Michael G, Buddy AN, Sueda Güzeldere e Alvan Nee, via Unsplash.</p>
+</footer>
+
+<!-- Aviso no lugar do WhatsApp/telefone real -->
+<div class="aviso" id="aviso" hidden>
+  <div class="aviso__caixa" role="dialog" aria-modal="true" aria-labelledby="avisoTitulo">
+    <button class="aviso__fechar" type="button" aria-label="Fechar">×</button>
+    <p class="sobre">Demonstração</p>
+    <h3 id="avisoTitulo">Na página real, isto abre o WhatsApp da empresa com esta mensagem:</h3>
+    <div class="aviso__msg" id="avisoMsg"></div>
+    <button class="btn btn--escuro aviso__ok" type="button">Entendi</button>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="pata" viewBox="0 0 64 64"><ellipse cx="32" cy="40" rx="11" ry="9"/><circle cx="19" cy="27" r="5"/><circle cx="27" cy="19" r="5"/><circle cx="37" cy="19" r="5"/><circle cx="45" cy="27" r="5"/></symbol>
+</svg>
+
+<script src="app.js" defer></script>
+</body>
+</html>

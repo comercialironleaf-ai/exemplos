@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cerne Marcenaria · Móveis planejados em Chapecó (exemplo)</title>
+<meta name="description" content="Página de exemplo feita pela Ironleaf Software: marcenaria fictícia de móveis planejados, com galeria de projetos e orçamento em 3 passos.">
+<meta name="theme-color" content="#21170f">
+<link rel="preload" href="assets/fontes/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/inter-tight-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2321170f'/%3E%3Cg fill='none' stroke='%23c9a46a' stroke-width='1.6'%3E%3Cellipse cx='16' cy='16' rx='10' ry='9'/%3E%3Cellipse cx='16.5' cy='16' rx='6' ry='5.2'/%3E%3Cellipse cx='17' cy='16' rx='2.4' ry='2'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+
+<div class="aviso-demo" role="note">
+  <span>Exemplo criado pela Ironleaf · empresa fictícia</span>
+  <a href="https://ironleaf-76b.pages.dev/#comecar">Quero uma assim <span aria-hidden="true">→</span></a>
+</div>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Cerne Marcenaria, início">
+    <svg class="marca__anel" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="20" cy="20" rx="17" ry="15.5"/><ellipse cx="20.8" cy="20.2" rx="11.6" ry="10.4"/><ellipse cx="21.5" cy="20.4" rx="6.4" ry="5.6"/><ellipse cx="22" cy="20.5" rx="2" ry="1.7"/></g></svg>
+    <span class="marca__nome">Cerne<em>marcenaria</em></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#projetos">Projetos</a>
+    <a href="#processo">Como trabalhamos</a>
+    <a href="#orcamento">Orçamento</a>
+  </nav>
+  <a class="btn btn--latao btn--p" href="#orcamento">Pedir orçamento</a>
+</header>
+
+<main id="inicio">
+
+  <!-- Abertura -->
+  <section class="abertura madeira">
+    <div class="abertura__txt">
+      <p class="sobre">Móveis planejados sob medida · Chapecó, SC</p>
+      <h1 class="titulo">Móveis que nascem <em>da sua medida.</em></h1>
+      <p class="abertura__sub">Cozinhas, dormitórios, home office e banheiros feitos para o seu espaço. Do primeiro traço do projeto à última dobradiça, com a mesma equipe.</p>
+      <div class="abertura__acoes">
+        <a class="btn btn--latao" href="#orcamento">Fazer orçamento em 3 passos</a>
+        <a class="btn btn--linha" href="#projetos">Ver projetos</a>
+      </div>
+    </div>
+    <figure class="abertura__foto">
+      <div class="moldura">
+        <img src="assets/img/cozinha-nogueira.webp" width="1024" height="683" alt="Cozinha planejada com armários altos em madeira escura e bancada branca">
+      </div>
+      <svg class="cota cota--h" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5H100M0 0V10M100 0V10"/></svg>
+      <span class="cota__txt cota__txt--h" aria-hidden="true">largura da parede</span>
+      <svg class="cota cota--v" viewBox="0 0 10 100" preserveAspectRatio="none" aria-hidden="true"><path d="M5 0V100M0 0H10M0 100H10"/></svg>
+      <figcaption><span>Cozinha</span> nogueira e laca branca</figcaption>
+    </figure>
+  </section>
+
+  <!-- Materiais -->
+  <div class="materiais" aria-label="Materiais com que trabalhamos">
+    <div class="materiais__trilho">
+      <span>MDF de alta densidade</span><i></i><span>Lâmina natural</span><i></i><span>Laca fosca</span><i></i><span>Freijó</span><i></i><span>Carvalho</span><i></i><span>Nogueira</span><i></i><span>Ferragens com amortecedor</span><i></i>
+      <span aria-hidden="true">MDF de alta densidade</span><i></i><span aria-hidden="true">Lâmina natural</span><i></i><span aria-hidden="true">Laca fosca</span><i></i><span aria-hidden="true">Freijó</span><i></i><span aria-hidden="true">Carvalho</span><i></i><span aria-hidden="true">Nogueira</span><i></i><span aria-hidden="true">Ferragens com amortecedor</span><i></i>
+    </div>
+  </div>
+
+  <!-- Projetos -->
+  <section class="projetos" id="projetos">
+    <div class="cab">
+      <p class="sobre">Projetos</p>
+      <h2 class="h2">Cada ambiente, <em>um desenho só dele.</em></h2>
+      <p class="cab__sub">Filtre por ambiente e toque numa foto para ver em tela cheia.</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar projetos por ambiente">
+      <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos <b></b></button>
+      <button type="button" class="filtro" data-filtro="cozinha" aria-pressed="false">Cozinha <b></b></button>
+      <button type="button" class="filtro" data-filtro="dormitorio" aria-pressed="false">Dormitório <b></b></button>
+      <button type="button" class="filtro" data-filtro="office" aria-pressed="false">Home office <b></b></button>
+      <button type="button" class="filtro" data-filtro="banheiro" aria-pressed="false">Banheiro <b></b></button>
+    </div>
+    <p class="sr" aria-live="polite" id="filtro-status"></p>
+    <ul class="galeria" id="galeria">
+      <li class="peca peca--larga" data-amb="cozinha"><button type="button"><img src="assets/img/cozinha-nogueira.webp" width="1024" height="683" loading="lazy" alt="Cozinha com torre de fornos em madeira escura e ilha branca"><span class="peca__leg"><b>Cozinha</b> Torre de fornos em nogueira</span></button></li>
+      <li class="peca" data-amb="dormitorio"><button type="button"><img src="assets/img/dormitorio-armario.webp" width="1024" height="717" loading="lazy" alt="Dormitório com guarda-roupa planejado em madeira clara do chão ao teto"><span class="peca__leg"><b>Dormitório</b> Guarda-roupa do chão ao teto</span></button></li>
+      <li class="peca" data-amb="banheiro"><button type="button"><img src="assets/img/banheiro-gabinete.webp" width="1024" height="680" loading="lazy" alt="Banheiro claro com gabinete de madeira sob a bancada"><span class="peca__leg"><b>Banheiro</b> Gabinete em madeira natural</span></button></li>
+      <li class="peca" data-amb="office"><button type="button"><img src="assets/img/office-estante.webp" width="1024" height="683" loading="lazy" alt="Home office com mesa e prateleira de madeira clara"><span class="peca__leg"><b>Home office</b> Mesa e nicho sob medida</span></button></li>
+      <li class="peca" data-amb="cozinha"><button type="button"><img src="assets/img/cozinha-linear.webp" width="1024" height="683" loading="lazy" alt="Cozinha linear com armários em madeira listrada e bancada branca"><span class="peca__leg"><b>Cozinha</b> Linear com bancada em quartzo</span></button></li>
+      <li class="peca peca--alta" data-amb="banheiro"><button type="button"><img src="assets/img/banheiro-armarios.webp" width="941" height="1024" loading="lazy" alt="Banheiro com armário alto e gabinete em madeira clara"><span class="peca__leg"><b>Banheiro</b> Armário alto e gabinete</span></button></li>
+      <li class="peca" data-amb="dormitorio"><button type="button"><img src="assets/img/dormitorio-painel.webp" width="1024" height="576" loading="lazy" alt="Quarto com painel de madeira na cabeceira e iluminação embutida"><span class="peca__leg"><b>Dormitório</b> Painel com luz embutida</span></button></li>
+      <li class="peca" data-amb="office"><button type="button"><img src="assets/img/office-nicho.webp" width="960" height="640" loading="lazy" alt="Prateleira de madeira com livros"><span class="peca__leg"><b>Home office</b> Estante em madeira maciça</span></button></li>
+      <li class="peca" data-amb="cozinha"><button type="button"><img src="assets/img/cozinha-u.webp" width="1024" height="683" loading="lazy" alt="Cozinha em U com armários creme e madeira"><span class="peca__leg"><b>Cozinha</b> Em U, creme e madeira</span></button></li>
+      <li class="peca peca--deitada" data-amb="dormitorio"><button type="button"><img src="assets/img/dormitorio-infantil.webp" width="960" height="540" loading="lazy" alt="Quarto infantil com cama, escrivaninha e nichos planejados"><span class="peca__leg"><b>Dormitório</b> Quarto infantil com escrivaninha</span></button></li>
+    </ul>
+    <p class="credito">Fotos ilustrativas de domínio público. Numa página real, entram as fotos dos seus projetos.</p>
+  </section>
+
+  <!-- Processo -->
+  <section class="processo madeira" id="processo">
+    <div class="cab cab--claro">
+      <p class="sobre">Como trabalhamos</p>
+      <h2 class="h2">Nada vai para a serra <em>antes do seu sim.</em></h2>
+    </div>
+    <ol class="regua" id="regua">
+      <li class="regua__linha" aria-hidden="true"><i></i></li>
+      <li class="etapa">
+        <span class="etapa__n">01</span>
+        <h3>Medição no local</h3>
+        <p>Vamos até o seu espaço, medimos cada parede e anotamos tomadas, janelas e encanamento.</p>
+      </li>
+      <li class="etapa">
+        <span class="etapa__n">02</span>
+        <h3>Projeto em 3D</h3>
+        <p>Você vê o ambiente pronto na tela, escolhe acabamentos e ajusta o que quiser antes de aprovar.</p>
+      </li>
+      <li class="etapa">
+        <span class="etapa__n">03</span>
+        <h3>Produção na marcenaria</h3>
+        <p>Corte, fita de borda e montagem das peças na nossa oficina, com conferência peça por peça.</p>
+      </li>
+      <li class="etapa">
+        <span class="etapa__n">04</span>
+        <h3>Montagem e limpeza</h3>
+        <p>A equipe instala, regula portas e gavetas e entrega o ambiente limpo, pronto para usar.</p>
+      </li>
+    </ol>
+    <div class="oficina">
+      <img src="assets/img/oficina-plainas.webp" width="1024" height="685" loading="lazy" alt="Plainas de madeira sobre a bancada de uma oficina">
+      <ul class="garantias">
+        <li><b>Um responsável</b> acompanha o seu projeto do começo ao fim.</li>
+        <li><b>Ferragens com amortecedor</b> em portas e gavetas.</li>
+        <li><b>Orçamento por escrito</b> com materiais e acabamentos descritos.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Orçamento -->
+  <section class="orcamento" id="orcamento">
+    <div class="cab">
+      <p class="sobre">Orçamento</p>
+      <h2 class="h2">Três passos <em>e a gente começa a desenhar.</em></h2>
+      <p class="cab__sub">Leva cerca de um minuto. Não precisa saber as medidas exatas.</p>
+    </div>
+
+    <form class="orc" id="orc" novalidate>
+      <ol class="orc__passos" aria-label="Progresso">
+        <li class="ativo" data-p="1"><span>1</span> Ambientes</li>
+        <li data-p="2"><span>2</span> Medidas e prazo</li>
+        <li data-p="3"><span>3</span> Contato</li>
+      </ol>
+
+      <!-- Passo 1 -->
+      <fieldset class="orc__etapa ativo" data-etapa="1">
+        <legend class="orc__titulo">Quais ambientes você quer planejar?</legend>
+        <p class="orc__dica">Pode marcar mais de um.</p>
+        <div class="chips chips--grande">
+          <label class="chip"><input type="checkbox" name="amb" value="Cozinha"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4zM4 10V5h16v5M9 14h6M8 5v5"/></svg>Cozinha</span></label>
+          <label class="chip"><input type="checkbox" name="amb" value="Dormitório"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V8M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5M6 12h2"/></svg>Dormitório</span></label>
+          <label class="chip"><input type="checkbox" name="amb" value="Home office"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11h18M5 11v9M19 11v9M14 11v5h5M7 4h10v4H7z"/></svg>Home office</span></label>
+          <label class="chip"><input type="checkbox" name="amb" value="Banheiro"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM7 12V6a2 2 0 0 1 4 0"/></svg>Banheiro</span></label>
+          <label class="chip"><input type="checkbox" name="amb" value="Sala"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18v-6a2 2 0 0 1 4 0v2h8v-2a2 2 0 0 1 4 0v6zM6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg>Sala</span></label>
+          <label class="chip"><input type="checkbox" name="amb" value="Lavanderia"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM5 8h14"/><circle cx="12" cy="14" r="3.5"/></svg>Lavanderia</span></label>
+        </div>
+        <p class="erro" id="erro-1" role="alert"></p>
+        <div class="orc__nav"><span></span><button type="button" class="btn btn--escuro" data-ir="2">Continuar <span aria-hidden="true">→</span></button></div>
+      </fieldset>
+
+      <!-- Passo 2 -->
+      <fieldset class="orc__etapa" data-etapa="2" hidden>
+        <legend class="orc__titulo">Medidas e prazo</legend>
+        <div class="opcoes" role="radiogroup" aria-label="Você tem as medidas?">
+          <label class="opcao"><input type="radio" name="medida" value="sei" checked><span><b>Tenho medidas aproximadas</b><small>Basta a parede principal, em metros.</small></span></label>
+          <label class="opcao"><input type="radio" name="medida" value="visita"><span><b>Não sei, quero visita técnica</b><small>A equipe mede no local.</small></span></label>
+        </div>
+        <div class="medidas" id="medidas">
+          <label class="campo"><span>Largura (m)</span><input type="text" inputmode="decimal" name="largura" placeholder="ex.: 3,20" autocomplete="off"></label>
+          <span class="medidas__x" aria-hidden="true">×</span>
+          <label class="campo"><span>Altura (m)</span><input type="text" inputmode="decimal" name="altura" placeholder="ex.: 2,60" autocomplete="off"></label>
+        </div>
+        <p class="orc__rotulo" id="rot-prazo">Para quando você gostaria?</p>
+        <div class="chips" role="radiogroup" aria-labelledby="rot-prazo">
+          <label class="chip"><input type="radio" name="prazo" value="O quanto antes"><span>O quanto antes</span></label>
+          <label class="chip"><input type="radio" name="prazo" value="Nos próximos 3 meses"><span>Nos próximos 3 meses</span></label>
+          <label class="chip"><input type="radio" name="prazo" value="Ainda estou pesquisando"><span>Ainda estou pesquisando</span></label>
+        </div>
+        <p class="orc__rotulo" id="rot-invest">Faixa de investimento <small>(opcional)</small></p>
+        <div class="chips" role="radiogroup" aria-labelledby="rot-invest">
+          <label class="chip"><input type="radio" name="invest" value="Até R$ 15 mil"><span>Até R$ 15 mil</span></label>
+          <label class="chip"><input type="radio" name="invest" value="R$ 15 a 30 mil"><span>R$ 15 a 30 mil</span></label>
+          <label class="chip"><input type="radio" name="invest" value="R$ 30 a 60 mil"><span>R$ 30 a 60 mil</span></label>
+          <label class="chip"><input type="radio" name="invest" value="Acima de R$ 60 mil"><span>Acima de R$ 60 mil</span></label>
+          <label class="chip"><input type="radio" name="invest" value="" checked><span>Prefiro não dizer</span></label>
+        </div>
+        <p class="erro" id="erro-2" role="alert"></p>
+        <div class="orc__nav"><button type="button" class="btn btn--texto" data-ir="1"><span aria-hidden="true">←</span> Voltar</button><button type="button" class="btn btn--escuro" data-ir="3">Continuar <span aria-hidden="true">→</span></button></div>
+      </fieldset>
+
+      <!-- Passo 3 -->
+      <fieldset class="orc__etapa" data-etapa="3" hidden>
+        <legend class="orc__titulo">Para quem enviamos a proposta?</legend>
+        <div class="campos">
+          <label class="campo"><span>Seu nome</span><input type="text" name="nome" autocomplete="name" placeholder="Como você prefere ser chamado"></label>
+          <label class="campo"><span>Celular com DDD</span><input type="tel" name="celular" autocomplete="tel-national" inputmode="tel" placeholder="(49) 90000-0000" maxlength="15"></label>
+          <label class="campo campo--largo"><span>Bairro <small>(opcional)</small></span><input type="text" name="bairro" autocomplete="address-level3" placeholder="ex.: Centro"></label>
+        </div>
+        <p class="erro" id="erro-3" role="alert"></p>
+        <div class="orc__nav"><button type="button" class="btn btn--texto" data-ir="2"><span aria-hidden="true">←</span> Voltar</button><button type="submit" class="btn btn--escuro">Ver resumo <span aria-hidden="true">→</span></button></div>
+      </fieldset>
+
+      <!-- Resumo -->
+      <div class="orc__etapa resumo" data-etapa="4" hidden tabindex="-1">
+        <div class="resumo__cab">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M12 20.5l5.5 5.5L29 14.5"/></svg>
+          <div><p class="orc__titulo">Tudo certo. Confira o seu pedido.</p><p class="orc__dica">Se algo estiver errado, volte e ajuste.</p></div>
+        </div>
+        <dl class="ficha" id="ficha"></dl>
+        <div class="orc__nav">
+          <button type="button" class="btn btn--texto" data-ir="1">Editar</button>
+          <button type="button" class="btn btn--zap" id="enviar-zap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1a4 4 0 0 1-2.4-2.4l1-1-1-2z"/></svg>Enviar pelo WhatsApp</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+</main>
+
+<footer class="rodape madeira">
+  <div class="rodape__linha">
+    <a class="marca marca--claro" href="#inicio" aria-label="Cerne Marcenaria, voltar ao início">
+      <svg class="marca__anel" viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="20" cy="20" rx="17" ry="15.5"/><ellipse cx="20.8" cy="20.2" rx="11.6" ry="10.4"/><ellipse cx="21.5" cy="20.4" rx="6.4" ry="5.6"/><ellipse cx="22" cy="20.5" rx="2" ry="1.7"/></g></svg>
+      <span class="marca__nome">Cerne<em>marcenaria</em></span>
+    </a>
+    <p>Móveis planejados sob medida · Chapecó, SC</p>
+  </div>
+  <div class="rodape__linha rodape__linha--fina">
+    <p>Página de exemplo feita pela Ironleaf Software. A Cerne Marcenaria é fictícia.</p>
+    <a href="../">← Ver todos os exemplos</a>
+  </div>
+</footer>
+
+<button type="button" class="zap-fixo" id="zap-fixo" aria-label="Conversar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 1a4 4 0 0 1-2.4-2.4l1-1-1-2z"/></svg>
+</button>
+
+<!-- Galeria em tela cheia -->
+<dialog class="tela" id="tela" aria-label="Projeto em tela cheia">
+  <figure class="tela__fig">
+    <img id="tela-img" src="" alt="">
+    <figcaption><span id="tela-leg"></span><span class="tela__cont" id="tela-cont"></span></figcaption>
+  </figure>
+  <button type="button" class="tela__btn tela__ant" id="tela-ant" aria-label="Foto anterior"><span aria-hidden="true">←</span></button>
+  <button type="button" class="tela__btn tela__prox" id="tela-prox" aria-label="Próxima foto"><span aria-hidden="true">→</span></button>
+  <button type="button" class="tela__btn tela__fechar" id="tela-fechar" aria-label="Fechar"><span aria-hidden="true">×</span></button>
+</dialog>
+
+<!-- Aviso do WhatsApp -->
+<dialog class="zap" id="zap" aria-labelledby="zap-tit">
+  <p class="zap__tit" id="zap-tit">Na página real, isto abre o WhatsApp da empresa com esta mensagem:</p>
+  <div class="zap__balao"><pre id="zap-msg"></pre><span class="zap__hora" aria-hidden="true">agora ✓✓</span></div>
+  <div class="zap__acoes">
+    <button type="button" class="btn btn--texto" id="zap-copiar">Copiar mensagem</button>
+    <button type="button" class="btn btn--escuro" id="zap-fechar">Entendi</button>
+  </div>
+  <p class="zap__nota">Nesta demonstração nenhuma mensagem é enviada.</p>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

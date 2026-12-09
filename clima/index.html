@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Brisa Clima · Ar-condicionado em Chapecó (exemplo)</title>
+<meta name="description" content="Página de exemplo feita pela Ironleaf: instalação, limpeza e higienização de ar-condicionado na sua casa.">
+<meta name="theme-color" content="#0b1f33">
+<link rel="preload" href="assets/fontes/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230b1f33'/%3E%3Cpath d='M7 12c4-3 7 3 11 0s5-2 7-1M7 18c4-3 7 3 11 0s5-2 7-1' fill='none' stroke='%23bfe0f5' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='23' r='2.6' fill='%23ff6b2c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<div class="aviso-demo">
+  <span>Exemplo criado pela Ironleaf · empresa fictícia</span>
+  <a href="https://ironleaf-76b.pages.dev/#comecar">Quero uma assim →</a>
+</div>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" aria-label="Brisa Clima, início">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="currentColor"/><path d="M9 16c5-4 9 4 14 0s7-3 9-1.5M9 23.5c5-4 9 4 14 0s7-3 9-1.5" fill="none" stroke="#0b1f33" stroke-width="3" stroke-linecap="round"/><circle cx="30" cy="30" r="3" fill="#ff6b2c"/></svg>
+    <span>brisa<b>clima</b></span>
+  </a>
+  <nav class="menu" aria-label="Seções">
+    <a href="#servicos">Serviços</a>
+    <a href="#calculadora">Qual BTU?</a>
+    <a href="#como">Como funciona</a>
+  </nav>
+  <a class="btn btn--laranja btn--peq" href="#pedido">Pedir visita</a>
+</header>
+
+<main>
+  <!-- 1. Abertura -->
+  <section class="abre" id="inicio">
+    <div class="abre__fundo" aria-hidden="true"></div>
+    <div class="abre__txt">
+      <p class="selo-linha"><i></i> Instalação · Limpeza · Higienização · Conserto</p>
+      <h1>Ar gelado de verdade. <span>Sem sujeira, sem susto.</span></h1>
+      <p class="abre__sub">A Brisa Clima instala e cuida do seu ar-condicionado na sua casa, em Chapecó. Você sabe o preço antes de começar e marca o horário pelo celular.</p>
+      <div class="abre__acoes">
+        <a class="btn btn--laranja" href="#pedido">Pedir visita</a>
+        <a class="btn btn--vidro" href="#calculadora">Descobrir meu BTU</a>
+      </div>
+      <ul class="abre__pontos">
+        <li>Orçamento antes do serviço</li>
+        <li>Técnico vai até você</li>
+        <li>Casa limpa no fim</li>
+      </ul>
+    </div>
+
+    <div class="cena" aria-hidden="true">
+      <div class="cena__parede">
+        <div class="split">
+          <div class="split__topo"></div>
+          <div class="split__visor"><span id="temp">30</span><small>°C</small></div>
+          <div class="split__led"></div>
+          <div class="split__aleta"></div>
+        </div>
+        <div class="cone"></div>
+        <svg class="vento" viewBox="0 0 420 340" preserveAspectRatio="none">
+          <defs><linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#7fc0ef"/></linearGradient></defs>
+          <path d="M60 0 C 40 80, 90 130, 30 210 S -10 300, 20 340"/>
+          <path d="M130 0 C 110 90, 160 140, 100 220 S 70 300, 90 340"/>
+          <path d="M210 0 C 190 80, 240 150, 180 230 S 160 300, 190 340"/>
+          <path d="M290 0 C 270 90, 320 140, 270 220 S 260 300, 300 340"/>
+          <path d="M360 0 C 340 80, 400 150, 360 230 S 380 300, 410 340"/>
+        </svg>
+        <div class="flocos"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <svg class="sala" viewBox="0 0 400 130" aria-hidden="true">
+          <rect x="0" y="122" width="400" height="8" fill="rgba(191,224,245,.12)"/>
+          <g fill="#1a4269"><rect x="70" y="48" width="210" height="52" rx="16"/><rect x="52" y="72" width="40" height="46" rx="14"/><rect x="258" y="72" width="40" height="46" rx="14"/><rect x="80" y="84" width="190" height="34" rx="10"/></g>
+          <g fill="#235688"><rect x="92" y="58" width="80" height="34" rx="10"/><rect x="178" y="58" width="80" height="34" rx="10"/></g>
+          <rect x="196" y="66" width="34" height="24" rx="7" fill="#ff6b2c"/>
+          <g fill="#11304e"><rect x="78" y="116" width="6" height="7" rx="2"/><rect x="266" y="116" width="6" height="7" rx="2"/></g>
+          <path d="M345 122 l-8 -34 h36 l-8 34 z" fill="#235688"/>
+          <g fill="none" stroke="#7fc0ef" stroke-width="3" stroke-linecap="round"><path d="M355 88 C 350 64, 330 56, 322 40"/><path d="M355 88 C 358 60, 372 50, 384 34"/><path d="M355 88 C 354 66, 356 44, 352 22"/></g>
+        </svg>
+      </div>
+      <div class="cartao-flut cartao-flut--a"><b>22 °C</b><span>em poucos minutos</span></div>
+      <div class="cartao-flut cartao-flut--b"><i class="ok"></i><span>Filtro limpo<br><small>higienização feita</small></span></div>
+    </div>
+  </section>
+
+  <!-- 2. Serviços -->
+  <section class="secao" id="servicos">
+    <div class="cab">
+      <p class="rot">Serviços</p>
+      <h2>O que a gente faz na sua casa</h2>
+    </div>
+    <div class="servicos">
+      <article class="serv" data-serv="instalacao">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="12" width="38" height="14" rx="4"/><path d="M11 21h26M15 32v8M24 32v10M33 32v8"/></svg>
+        <h3>Instalação</h3>
+        <p>Do suporte ao primeiro ligar, com teste de funcionamento e acabamento caprichado.</p>
+        <span class="preco">a partir de <b>R$ 450</b></span>
+      </article>
+      <article class="serv" data-serv="limpeza">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 34l14-14M20 10l18 18M26 16l-8 8M14 38l-6 2 2-6"/><circle cx="36" cy="10" r="3"/></svg>
+        <h3>Limpeza</h3>
+        <p>Filtros, carenagem e bandeja limpos. O ar volta a sair forte e sem cheiro.</p>
+        <span class="preco">a partir de <b>R$ 180</b></span>
+      </article>
+      <article class="serv" data-serv="higienizacao">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6c6 9 12 15 12 23a12 12 0 0 1-24 0c0-8 6-14 12-23z"/><path d="M19 30a5 5 0 0 0 5 5"/></svg>
+        <h3>Higienização</h3>
+        <p>Limpeza profunda da serpentina e da turbina, com produto próprio para isso.</p>
+        <span class="preco">a partir de <b>R$ 250</b></span>
+      </article>
+      <article class="serv" data-serv="conserto">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8a9 9 0 0 0-9 12L8 33a4 4 0 0 0 6 6l13-13a9 9 0 0 0 12-9l-6 6-5-1-1-5z"/></svg>
+        <h3>Conserto</h3>
+        <p>Não gela, pinga ou faz barulho? O técnico encontra a causa e explica antes de mexer.</p>
+        <span class="preco">visita a partir de <b>R$ 120</b></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. Calculadora de BTU -->
+  <section class="secao calc-sec" id="calculadora">
+    <div class="cab cab--claro">
+      <p class="rot">Calculadora</p>
+      <h2>Qual ar-condicionado o seu cômodo precisa?</h2>
+      <p class="cab__sub">Responda quatro perguntas. A conta é a mesma que o técnico faz na visita.</p>
+    </div>
+    <div class="calc">
+      <form class="calc__form" id="calcForm" novalidate>
+        <div class="campo">
+          <label for="area">Tamanho do cômodo</label>
+          <div class="area-linha">
+            <input type="range" id="area" min="6" max="60" step="1" value="16" aria-describedby="areaVal">
+            <output id="areaVal" for="area"><b>16</b> m²</output>
+          </div>
+          <p class="dica">Não sabe? Multiplique a largura pelo comprimento. Ex.: 4 m × 4 m = 16 m².</p>
+        </div>
+        <fieldset class="campo">
+          <legend>Bate sol da tarde nesse cômodo?</legend>
+          <div class="pilulas">
+            <label><input type="radio" name="sol" value="nao" checked><span>Não</span></label>
+            <label><input type="radio" name="sol" value="sim"><span>Sim</span></label>
+          </div>
+        </fieldset>
+        <div class="duplo">
+          <div class="campo">
+            <span class="rotulo-campo" id="rPessoas">Pessoas no cômodo</span>
+            <div class="contador" data-alvo="pessoas" role="group" aria-labelledby="rPessoas">
+              <button type="button" data-d="-1" aria-label="Menos uma pessoa">−</button>
+              <output id="pessoas" aria-live="polite">2</output>
+              <button type="button" data-d="1" aria-label="Mais uma pessoa">+</button>
+            </div>
+          </div>
+          <div class="campo">
+            <span class="rotulo-campo" id="rAparelhos">Aparelhos ligados <small>(TV, computador)</small></span>
+            <div class="contador" data-alvo="aparelhos" role="group" aria-labelledby="rAparelhos">
+              <button type="button" data-d="-1" aria-label="Menos um aparelho">−</button>
+              <output id="aparelhos" aria-live="polite">1</output>
+              <button type="button" data-d="1" aria-label="Mais um aparelho">+</button>
+            </div>
+          </div>
+        </div>
+      </form>
+
+      <div class="calc__res" aria-live="polite">
+        <div class="mostrador">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <path class="mostrador__trilho" d="M20 110 A 80 80 0 0 1 180 110"/>
+            <path class="mostrador__cheio" id="arco" d="M20 110 A 80 80 0 0 1 180 110"/>
+          </svg>
+          <div class="mostrador__num"><b id="btu">12.000</b><span>BTUs</span></div>
+        </div>
+        <ol class="modelos" id="modelos">
+          <li data-m="9000">9 mil</li><li data-m="12000">12 mil</li><li data-m="18000">18 mil</li><li data-m="24000">24 mil</li><li data-m="30000">30 mil</li>
+        </ol>
+        <p class="conta" id="conta">16 m² × 600 + 1 pessoa a mais × 600 + 1 aparelho × 600 = 10.800 BTU/h</p>
+        <p class="aviso-calc">É uma estimativa. Na visita, o técnico confere o cômodo e confirma a potência.</p>
+        <button class="btn btn--laranja btn--larga" type="button" id="usarCalc">Pedir instalação de 12.000 BTUs</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Como funciona -->
+  <section class="secao" id="como">
+    <div class="cab">
+      <p class="rot">Como funciona</p>
+      <h2>Três passos, sem ligação demorada</h2>
+    </div>
+    <ol class="passos">
+      <li><span class="passos__n">1</span><h3>Você pede pelo celular</h3><p>Escolhe o serviço, o bairro e o turno. Leva menos de um minuto.</p></li>
+      <li><span class="passos__n">2</span><h3>A gente confirma o horário</h3><p>Você recebe o dia, o turno e o valor combinado antes da visita.</p></li>
+      <li><span class="passos__n">3</span><h3>Serviço feito na sua casa</h3><p>O técnico testa o aparelho com você e deixa tudo limpo.</p></li>
+    </ol>
+  </section>
+
+  <!-- 5. Pedido de visita -->
+  <section class="secao pedido-sec" id="pedido">
+    <div class="pedido">
+      <div class="pedido__lado">
+        <p class="rot">Pedir visita</p>
+        <h2>Conte o que precisa. A gente responde pelo WhatsApp.</h2>
+        <p>Nada é cobrado agora. Primeiro você recebe o horário e o valor.</p>
+        <div class="pedido__fluxo" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+
+      <form class="pedido__form" id="pedidoForm" novalidate>
+        <fieldset class="campo">
+          <legend>Qual serviço?</legend>
+          <div class="pilulas pilulas--4">
+            <label><input type="radio" name="servico" value="Instalação" required><span>Instalação</span></label>
+            <label><input type="radio" name="servico" value="Limpeza"><span>Limpeza</span></label>
+            <label><input type="radio" name="servico" value="Higienização"><span>Higienização</span></label>
+            <label><input type="radio" name="servico" value="Conserto"><span>Conserto</span></label>
+          </div>
+          <p class="erro" data-erro="servico">Escolha um serviço.</p>
+        </fieldset>
+
+        <div class="duplo">
+          <div class="campo">
+            <span class="rotulo-campo" id="rQtd">Quantos aparelhos?</span>
+            <div class="contador" data-alvo="qtd" role="group" aria-labelledby="rQtd">
+              <button type="button" data-d="-1" aria-label="Menos um aparelho">−</button>
+              <output id="qtd" aria-live="polite">1</output>
+              <button type="button" data-d="1" aria-label="Mais um aparelho">+</button>
+            </div>
+          </div>
+          <fieldset class="campo">
+            <legend>Melhor turno</legend>
+            <div class="pilulas">
+              <label><input type="radio" name="turno" value="manhã" checked><span>Manhã</span></label>
+              <label><input type="radio" name="turno" value="tarde"><span>Tarde</span></label>
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="campo">
+          <label for="bairro">Bairro</label>
+          <input id="bairro" name="bairro" list="bairros" autocomplete="address-level3" placeholder="Ex.: Centro" required>
+          <datalist id="bairros"><option value="Centro"><option value="Efapi"><option value="Passo dos Fortes"><option value="Presidente Médici"><option value="São Cristóvão"><option value="Jardim Itália"><option value="Palmital"><option value="Santa Maria"></datalist>
+          <p class="erro" data-erro="bairro">Diga o bairro para a gente ver o deslocamento.</p>
+        </div>
+
+        <div class="duplo">
+          <div class="campo">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" autocomplete="given-name" placeholder="Como podemos te chamar?" required>
+            <p class="erro" data-erro="nome">Escreva seu nome.</p>
+          </div>
+          <div class="campo">
+            <label for="cel">Celular com DDD</label>
+            <input id="cel" name="cel" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="(49) 99999-9999" required>
+            <p class="erro" data-erro="cel">Confira o número: DDD e 9 dígitos.</p>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="obs">Algo mais? <small>(opcional)</small></label>
+          <textarea id="obs" name="obs" rows="2" placeholder="Ex.: aparelho no 2º andar, pinga água na parede"></textarea>
+        </div>
+
+        <button class="btn btn--laranja btn--larga" type="submit">Ver resumo do pedido</button>
+      </form>
+
+      <div class="resumo" id="resumo" hidden tabindex="-1">
+        <div class="resumo__cab"><i class="ok"></i><div><b>Pedido pronto</b><span>Confira antes de enviar</span></div></div>
+        <dl id="resumoLista"></dl>
+        <div class="resumo__acoes">
+          <button class="btn btn--whats btn--larga" type="button" id="abrirWhats">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+            Enviar pelo WhatsApp
+          </button>
+          <button class="btn btn--linha btn--larga" type="button" id="editar">Editar pedido</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Dúvidas -->
+  <section class="secao" id="duvidas">
+    <div class="cab">
+      <p class="rot">Dúvidas rápidas</p>
+      <h2>Antes de pedir</h2>
+    </div>
+    <div class="faq">
+      <details><summary>Preciso estar em casa?</summary><p>Sim, ou alguém maior de idade. O técnico mostra o serviço pronto e testa o aparelho com você.</p></details>
+      <details><summary>Vocês levam o material?</summary><p>Sim. Produtos de limpeza, ferramentas e proteção para o chão e os móveis vão com o técnico.</p></details>
+      <details><summary>E se precisar trocar uma peça?</summary><p>O técnico mostra o problema e passa o valor antes. Nada é trocado sem o seu de acordo.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="rodape__linha">
+    <a class="marca marca--claro" href="#inicio" aria-label="Brisa Clima, início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="currentColor"/><path d="M9 16c5-4 9 4 14 0s7-3 9-1.5M9 23.5c5-4 9 4 14 0s7-3 9-1.5" fill="none" stroke="#0b1f33" stroke-width="3" stroke-linecap="round"/><circle cx="30" cy="30" r="3" fill="#ff6b2c"/></svg>
+      <span>brisa<b>clima</b></span>
+    </a>
+    <p>Chapecó, SC · Atendimento na sua casa</p>
+  </div>
+  <div class="rodape__linha rodape__linha--fim">
+    <p>Página de exemplo feita pela Ironleaf Software. A Brisa Clima é uma empresa fictícia.</p>
+    <a href="../">← Ver todos os exemplos</a>
+  </div>
+</footer>
+
+<a class="whats-flut" href="#pedido" aria-label="Pedir visita pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>
+</a>
+
+<dialog class="modal" id="modal" aria-labelledby="modalTit">
+  <div class="modal__corpo">
+    <p class="modal__tag">Demonstração</p>
+    <h2 id="modalTit">Na página real, isto abre o WhatsApp da empresa com esta mensagem:</h2>
+    <div class="bolha" id="mensagem"></div>
+    <p class="modal__nota">Nada foi enviado. Esta é uma página de exemplo.</p>
+    <div class="modal__acoes">
+      <a class="btn btn--laranja" href="https://ironleaf-76b.pages.dev/#comecar">Quero uma página assim</a>
+      <button class="btn btn--linha" type="button" id="fecharModal">Fechar</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
