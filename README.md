@@ -17,7 +17,7 @@ Landing pages de demonstração feitas pela [Ironleaf Software](https://ironleaf
 
 ## Sistemas e automação
 
-Quatro das empresas acima também ganharam um sistema de exemplo, com dados fictícios e tudo funcionando no navegador.
+Quatro das empresas acima também ganharam um sistema de exemplo, e há mais duas telas de exemplo (Raio-X e acompanhamento), com dados fictícios e tudo funcionando no navegador.
 
 | Pasta | Serviço | Empresa fictícia | O que mostra |
 |---|---|---|---|
@@ -25,6 +25,8 @@ Quatro das empresas acima também ganharam um sistema de exemplo, com dados fict
 | `painel-anuncios/` | Painel de anúncios | Velá Estética | Investimento, contatos e custo por agendamento no Meta e no Google |
 | `estoque/` | Planilha inteligente | Estrondo Burger | Pedido que baixa ingredientes, aviso de estoque mínimo e lista de compras |
 | `reativacao/` | Reativação de clientes | Quintal Vet | Lista de clientes parados e prévia da mensagem pelo WhatsApp oficial |
+| `raio-x-exemplo/` | Raio-X (diagnóstico) | Padaria Exemplo | Relatório de exemplo para imprimir: onde o tempo se perde, 3 oportunidades priorizadas e próximo passo |
+| `acompanhamento/` | Acompanhamento de projeto | Oficina Modelo | Linha do tempo das etapas, entregas, próxima entrega e pedidos de ajuste salvos no navegador |
 
 ## Como rodar
 

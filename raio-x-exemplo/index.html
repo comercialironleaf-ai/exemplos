@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Relatório Raio-X · Padaria Exemplo · Exemplo Ironleaf</title>
+<meta name="description" content="Exemplo de Raio-X feito pela Ironleaf: o relatório que o cliente recebe depois do diagnóstico. Empresa e números fictícios.">
+<meta name="theme-color" content="#16181a">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fontes/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fontes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="faixa-demo">
+  <span class="tag-ficticio">Exemplo fictício</span>
+  <span>Exemplo criado pela Ironleaf · empresa fictícia · dados de exemplo</span>
+  <a href="https://ironleaf-76b.pages.dev/#contato">Quero um assim →</a>
+</div>
+
+<div class="barra-acoes">
+  <a href="../">← Voltar aos exemplos</a>
+  <button type="button" id="btnImprimir">Imprimir ou salvar em PDF</button>
+</div>
+
+<main class="folha">
+  <header class="capa">
+    <img class="capa__logo" src="../assets/ironleaf-logo.svg" alt="Ironleaf" width="132" height="32">
+    <p class="rot">Relatório Raio-X</p>
+    <h1>Raio-X da Padaria Exemplo</h1>
+    <p class="capa__sub">O que encontramos, o que vale arrumar primeiro e o que fazer em seguida.</p>
+    <dl class="capa__dados">
+      <div><dt>Negócio</dt><dd>Padaria Exemplo (fictícia)</dd></div>
+      <div><dt>Responsável</dt><dd>Dona Marta (nome de exemplo)</dd></div>
+      <div><dt>Data do relatório</dt><dd>Data de exemplo</dd></div>
+      <div><dt>Feito por</dt><dd>Ironleaf Software</dd></div>
+    </dl>
+  </header>
+
+  <section class="bloco" aria-labelledby="t1">
+    <p class="num">1</p>
+    <div>
+      <h2 id="t1">Resumo do negócio</h2>
+      <p>A Padaria Exemplo é uma padaria de bairro com balcão, encomendas de bolos e salgados para festas e entrega local. A equipe tem 6 pessoas. Os pedidos chegam por WhatsApp, pelo telefone e no balcão. Os clientes de festa são quem mais dá lucro, mas também quem mais dá trabalho para atender.</p>
+      <ul class="fatos">
+        <li><b>Como vende hoje</b>Balcão e encomenda pelo WhatsApp</li>
+        <li><b>Como controla</b>Caderno e uma planilha só da dona</li>
+        <li><b>Como é achada</b>Perfil no Google e boca a boca</li>
+        <li><b>Site</b>Não tem</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="t2">
+    <p class="num">2</p>
+    <div>
+      <h2 id="t2">Onde o tempo se perde hoje</h2>
+      <p>Seguimos um dia de trabalho de exemplo e anotamos onde a dona para o que está fazendo para repetir uma tarefa.</p>
+      <ol class="perdas">
+        <li>
+          <h3>Pedidos do WhatsApp copiados para a planilha</h3>
+          <p>Cada encomenda chega em mensagem solta. À noite, alguém lê tudo e digita na planilha. Quando um pedido some no meio da conversa, o bolo sai errado ou nem sai.</p>
+          <p class="est">Estimativa deste exemplo: cerca de 1h por dia.</p>
+        </li>
+        <li>
+          <h3>Mesma pergunta respondida várias vezes</h3>
+          <p>"Qual o preço do bolo de 20 fatias?", "Até que horas encomenda?". As respostas são sempre as mesmas, mas são digitadas toda vez.</p>
+          <p class="est">Estimativa deste exemplo: cerca de 40 minutos por dia.</p>
+        </li>
+        <li>
+          <h3>Ninguém sabe o que fazer no dia seguinte</h3>
+          <p>A lista de produção é montada de manhã, relendo as conversas. Atrasos e esquecimentos aparecem na hora da entrega.</p>
+          <p class="est">Estimativa deste exemplo: cerca de 30 minutos por dia.</p>
+        </li>
+      </ol>
+      <p class="aviso-est"><b>Atenção:</b> os tempos acima são estimativas do negócio fictício deste exemplo. Em um Raio-X de verdade, medimos com você e com a sua equipe.</p>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="t3">
+    <p class="num">3</p>
+    <div>
+      <h2 id="t3">Três oportunidades, em ordem de prioridade</h2>
+      <p>Ordenamos pelo que ajuda mais com menos esforço. Esforço baixo quer dizer poucos dias de trabalho; alto quer dizer um projeto maior.</p>
+
+      <article class="oportunidade">
+        <header>
+          <span class="prio">Prioridade 1</span>
+          <h3>Formulário de encomenda que já cai organizado</h3>
+        </header>
+        <dl>
+          <div><dt>Problema</dt><dd>Pedidos soltos no WhatsApp, copiados à mão para a planilha.</dd></div>
+          <div><dt>Solução sugerida</dt><dd>Um formulário simples: o cliente escolhe o produto, a data e o horário. O pedido chega pronto, numa lista que mostra o que produzir amanhã.</dd></div>
+          <div><dt>Esforço</dt><dd><span class="esforco esforco--medio">Médio</span></dd></div>
+          <div><dt>Serviço Ironleaf</dt><dd><span class="servico">Software Sob Medida</span></dd></div>
+        </dl>
+      </article>
+
+      <article class="oportunidade">
+        <header>
+          <span class="prio">Prioridade 2</span>
+          <h3>Uma página com cardápio, preços e botão de encomenda</h3>
+        </header>
+        <dl>
+          <div><dt>Problema</dt><dd>Sem site, o cliente novo não acha o cardápio e pergunta tudo no WhatsApp.</dd></div>
+          <div><dt>Solução sugerida</dt><dd>Uma página simples com produtos, preços de referência, horário de encomenda e um botão que abre o WhatsApp com a mensagem já escrita.</dd></div>
+          <div><dt>Esforço</dt><dd><span class="esforco esforco--baixo">Baixo</span></dd></div>
+          <div><dt>Serviço Ironleaf</dt><dd><span class="servico">Landing Page</span></dd></div>
+        </dl>
+      </article>
+
+      <article class="oportunidade">
+        <header>
+          <span class="prio">Prioridade 3</span>
+          <h3>Alguém cuidando para tudo continuar funcionando</h3>
+        </header>
+        <dl>
+          <div><dt>Problema</dt><dd>Depois que o formulário e a página estiverem no ar, algo vai precisar de ajuste: um produto novo, um preço, um horário de feriado.</dd></div>
+          <div><dt>Solução sugerida</dt><dd>Acompanhamento mensal: pequenos ajustes, conferência de que tudo está no ar e atendimento quando algo der problema.</dd></div>
+          <div><dt>Esforço</dt><dd><span class="esforco esforco--alto">Alto</span> <small>(fica contínuo, mês a mês)</small></dd></div>
+          <div><dt>Serviço Ironleaf</dt><dd><span class="servico">Plano de Cuidado</span></dd></div>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <section class="bloco" aria-labelledby="t4">
+    <p class="num">4</p>
+    <div>
+      <h2 id="t4">Próximo passo sugerido</h2>
+      <p>Começar pela <b>prioridade 1</b>. Ela resolve a maior perda de tempo e serve de base para as outras duas.</p>
+      <ol class="passos">
+        <li>Você lê este relatório e escolhe o que quer fazer.</li>
+        <li>A Ironleaf monta uma prévia clicável da primeira entrega.</li>
+        <li>Você aprova a prévia ou pede ajustes.</li>
+        <li>Construímos, entregamos e explicamos como usar.</li>
+      </ol>
+      <p class="fechado"><b>Preço e prazo fechados antes de começar.</b> Você só autoriza o trabalho depois de saber quanto custa e em quanto tempo fica pronto.</p>
+    </div>
+  </section>
+
+  <footer class="rodape-folha">
+    <p>Este é um relatório de exemplo. A Padaria Exemplo e todos os dados são fictícios.</p>
+    <p class="nao-imprimir"><a href="../acompanhamento/">Ver como o cliente acompanha o projeto →</a></p>
+  </footer>
+</main>
+
+<script>
+document.getElementById('btnImprimir').addEventListener('click', function(){ window.print(); });
+</script>
+</body>
+</html>

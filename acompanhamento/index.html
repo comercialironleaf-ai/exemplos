@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Acompanhamento do projeto · Oficina Modelo · Exemplo Ironleaf</title>
+<meta name="description" content="Exemplo de tela de acompanhamento feita pela Ironleaf: o cliente vê em que etapa está o projeto, o que já foi entregue e pede ajustes. Dados fictícios.">
+<meta name="theme-color" content="#16181a">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fontes/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fontes/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="faixa-demo">
+  <span class="tag-ficticio">Exemplo fictício</span>
+  <span>Exemplo criado pela Ironleaf · empresa fictícia · dados de exemplo</span>
+  <a href="https://ironleaf-76b.pages.dev/#contato">Quero um assim →</a>
+</div>
+
+<header class="topo">
+  <img src="../assets/ironleaf-logo.svg" alt="Ironleaf" width="124" height="30">
+  <button type="button" class="btn btn--leve" id="btnRecomecar">Recomeçar exemplo</button>
+</header>
+
+<main class="app">
+  <section class="cab">
+    <p class="rot">Acompanhamento do projeto</p>
+    <h1>Site e formulário da Oficina Modelo</h1>
+    <p class="sub">Aqui você vê em que etapa está o seu projeto, o que já foi entregue e pode pedir ajustes. Troque de etapa para ver o que foi feito em cada uma.</p>
+    <p class="progresso-txt"><b id="pctTxt">0%</b> do projeto concluído <span class="dica">(estimativa do exemplo)</span></p>
+    <div class="barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barra" aria-label="Andamento do projeto"><i id="barraPreenche"></i></div>
+  </section>
+
+  <nav aria-label="Etapas do projeto" class="linha-tempo-wrap">
+    <ol class="linha-tempo" id="linhaTempo"></ol>
+  </nav>
+
+  <div class="grade">
+    <section class="cartao cartao--etapa" aria-live="polite" id="cartaoEtapa">
+      <p class="rot rot--escuro" id="etapaSituacao"></p>
+      <h2 id="etapaTitulo"></h2>
+      <p id="etapaDescricao" class="descricao"></p>
+      <h3>O que foi feito nesta etapa</h3>
+      <ul class="checklist" id="checklist"></ul>
+    </section>
+
+    <aside class="coluna">
+      <section class="cartao cartao--proxima" aria-labelledby="tProx">
+        <p class="rot">Próxima entrega</p>
+        <h2 id="tProx">Texto das páginas para revisar</h2>
+        <p class="data"><span class="cal" aria-hidden="true"></span><b>Quinta-feira, 12 de março</b> <small>(data de exemplo)</small></p>
+        <p class="descricao">Você recebe o texto de cada página para ler e dizer se está certo antes da gente montar tudo.</p>
+      </section>
+
+      <section class="cartao" aria-labelledby="tArq">
+        <h2 id="tArq">Arquivos e links entregues</h2>
+        <p class="dica">Os links abaixo são de exemplo e não abrem nada.</p>
+        <ul class="arquivos" id="arquivos"></ul>
+      </section>
+    </aside>
+  </div>
+
+  <section class="cartao cartao--ajustes" aria-labelledby="tAj">
+    <h2 id="tAj">Pedidos de ajuste</h2>
+    <p class="dica">Escreva o que quer mudar. Fica salvo neste navegador, só para você testar.</p>
+    <form id="formAjuste" class="form-ajuste" novalidate>
+      <label for="campoAjuste" class="sr-only">Descreva o ajuste</label>
+      <input id="campoAjuste" type="text" maxlength="140" placeholder="Ex.: trocar o horário de atendimento" autocomplete="off">
+      <button type="submit" class="btn">Adicionar pedido</button>
+    </form>
+    <p class="erro" id="erroAjuste" role="alert" hidden>Escreva o que você quer ajustar antes de adicionar.</p>
+    <ul class="ajustes" id="listaAjustes"></ul>
+    <p class="vazio" id="vazioAjustes" hidden>Nenhum pedido de ajuste por enquanto.</p>
+  </section>
+</main>
+
+<footer class="rodape">
+  <p>Tela de exemplo feita pela Ironleaf Software. A Oficina Modelo é uma empresa fictícia.</p>
+  <p><a href="../raio-x-exemplo/">Ver o Raio-X de exemplo</a> · <a href="../">Voltar aos exemplos</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
