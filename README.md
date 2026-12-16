@@ -15,6 +15,17 @@ Landing pages de demonstração feitas pela [Ironleaf Software](https://ironleaf
 | `imobiliaria/` | Imobiliária | Vésper Imóveis | Busca com filtros e simulador de financiamento SAC e Price |
 | `oficina/` | Oficina mecânica | Giro Alto | Orçamento por sintoma e tipo de carro, estimativa ao vivo e agendamento |
 
+## Sistemas e automação
+
+Quatro das empresas acima também ganharam um sistema de exemplo, com dados fictícios e tudo funcionando no navegador.
+
+| Pasta | Serviço | Empresa fictícia | O que mostra |
+|---|---|---|---|
+| `ordens-servico/` | Software sob medida | Giro Alto | Quadro de ordens de serviço com status, mecânico, prazo e aviso ao cliente |
+| `painel-anuncios/` | Painel de anúncios | Velá Estética | Investimento, contatos e custo por agendamento no Meta e no Google |
+| `estoque/` | Planilha inteligente | Estrondo Burger | Pedido que baixa ingredientes, aviso de estoque mínimo e lista de compras |
+| `reativacao/` | Reativação de clientes | Quintal Vet | Lista de clientes parados e prévia da mensagem pelo WhatsApp oficial |
+
 ## Como rodar
 
 Qualquer servidor estático na raiz da pasta. Exemplo: `npx serve .` e abrir `http://localhost:3000`.

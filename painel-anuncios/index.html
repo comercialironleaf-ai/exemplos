@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Painel de Anúncios · Velá Estética · Exemplo Ironleaf</title>
+  <meta name="description" content="Sistema de exemplo da Ironleaf: painel que junta investimento, contatos e agendamentos dos anúncios da Velá Estética, uma empresa fictícia.">
+  <meta name="theme-color" content="#2a2420">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fontes/manrope-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fontes/manrope-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fontes/cormorant-garamond-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o painel</a>
+
+  <div class="faixa" id="faixa" role="note">
+    <span>Exemplo criado pela Ironleaf · empresa fictícia · dados de exemplo</span>
+    <a href="https://ironleaf-76b.pages.dev/#contato">Quero um assim →</a>
+  </div>
+
+  <details class="caso" id="caso">
+    <summary>
+      <span class="caso__servico"><span class="caso__rot">Serviço Ironleaf</span> <strong>Painel de Anúncios · R$ 790</strong> <span class="caso__extra">com Rastreamento de Conversões Meta e Google, R$ 1.990</span></span>
+      <span class="caso__abrir">Ver o antes e depois <span data-ic="chevron" class="caso__seta"></span></span>
+    </summary>
+    <dl class="caso__ad">
+      <div><dt>Antes</dt><dd>Anúncio rodando no Meta e no Google sem saber quanto custa cada cliente que agenda.</dd></div>
+      <div class="caso__depois"><dt>Depois</dt><dd>Um painel que junta investimento, contatos e agendamentos por canal e mostra o custo de cada um.</dd></div>
+    </dl>
+  </details>
+
+  <div class="janela" id="app">
+    <aside class="lado" aria-label="Navegação do painel">
+      <div class="lado__fixo">
+        <div class="lado__marca">
+          <span class="lado__nome">Velá</span>
+          <span class="lado__tag">Anúncios</span>
+        </div>
+        <nav class="lado__menu" aria-label="Seções do painel">
+          <a href="#resumo" data-nav="resumo"><span data-ic="resumo"></span>Resumo</a>
+          <a href="#evolucao" data-nav="evolucao"><span data-ic="dia"></span>Dia a dia</a>
+          <a href="#sugestoes" data-nav="sugestoes"><span data-ic="sugestao"></span>O que mudar</a>
+          <a href="#funil" data-nav="funil"><span data-ic="funil"></span>Funil e canais</a>
+          <a href="#campanhas" data-nav="campanhas"><span data-ic="campanhas"></span>Campanhas</a>
+        </nav>
+        <div class="lado__contas">
+          <p class="lado__titulo">Contas ligadas</p>
+          <ul>
+            <li><span data-ic="social"></span><span>Meta Ads<small>Instagram e Facebook</small></span><i class="ok" title="Ligada"></i></li>
+            <li><span data-ic="busca"></span><span>Google Ads<small>Pesquisa, Maps e Display</small></span><i class="ok" title="Ligada"></i></li>
+            <li><span data-ic="agenda"></span><span>Agenda da clínica<small>Agendamentos e presença</small></span><i class="ok" title="Ligada"></i></li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <div class="principal">
+      <header class="appbar">
+        <span class="appbar__marca" aria-hidden="true">Velá</span>
+        <label class="busca">
+          <span data-ic="busca"></span>
+          <span class="sr">Buscar campanha</span>
+          <input type="search" id="busca" placeholder="Buscar campanha…" autocomplete="off" enterkeyhint="search">
+        </label>
+        <span class="appbar__carimbo"><i class="ponto-vivo"></i>Atualizado há 2 min</span>
+        <button class="icone-btn sino" type="button" id="sino" aria-label="Sugestões da semana">
+          <span data-ic="sino"></span><b class="sino__n" id="sinoN" aria-hidden="true"></b>
+        </button>
+        <div class="usuario">
+          <span class="avatar" aria-hidden="true">EV</span>
+          <span class="usuario__txt"><strong>Equipe Velá</strong><small>Recepção e marketing</small></span>
+        </div>
+      </header>
+
+      <main class="corpo" id="conteudo">
+        <div class="barra" id="resumo">
+          <div class="barra__titulo">
+            <h1>Como os anúncios estão indo</h1>
+            <p id="periodoTxt" aria-live="polite">—</p>
+          </div>
+          <button class="btn btn--fantasma" type="button" id="recomecar"><span data-ic="recomecar"></span>Recomeçar exemplo</button>
+        </div>
+
+        <div class="filtros" role="group" aria-label="Filtros">
+          <div class="seg" role="group" aria-labelledby="rPeriodo">
+            <span class="seg__rot" id="rPeriodo">Período</span>
+            <div class="seg__opcoes" id="fPeriodo">
+              <button type="button" data-periodo="7">7 dias</button>
+              <button type="button" data-periodo="30">30 dias</button>
+              <button type="button" data-periodo="90">90 dias</button>
+            </div>
+          </div>
+          <div class="seg" role="group" aria-labelledby="rCanal">
+            <span class="seg__rot" id="rCanal">Canal</span>
+            <div class="seg__opcoes" id="fCanal">
+              <button type="button" data-canal="todos">Todos</button>
+              <button type="button" data-canal="meta"><span data-ic="social"></span>Meta <small>Instagram/Facebook</small></button>
+              <button type="button" data-canal="google"><span data-ic="busca"></span>Google</button>
+            </div>
+          </div>
+        </div>
+
+        <section class="kpis" aria-label="Números do período" id="kpis"></section>
+
+        <div class="linha2">
+          <section class="cartao grafico" id="evolucao" aria-labelledby="tGrafico">
+            <div class="cartao__cab">
+              <div>
+                <h2 id="tGrafico">Dia a dia</h2>
+                <p class="cartao__sub">Passe o mouse ou toque num dia para ver os números.</p>
+              </div>
+              <ul class="legenda" aria-hidden="true">
+                <li><i class="leg leg--invest"></i>Investimento (R$)</li>
+                <li><i class="leg leg--agend"></i>Agendamentos</li>
+              </ul>
+            </div>
+            <div class="grafico__area" id="grafico"></div>
+            <p class="grafico__resumo" id="graficoResumo"></p>
+          </section>
+
+          <section class="cartao sugestoes" id="sugestoes" aria-labelledby="tSug" tabindex="-1">
+            <div class="cartao__cab">
+              <div>
+                <h2 id="tSug">O que mudar esta semana</h2>
+                <p class="cartao__sub" id="sugSub">Calculado com os números do período escolhido.</p>
+              </div>
+            </div>
+            <ol class="sug__lista" id="sugLista"></ol>
+          </section>
+        </div>
+
+        <div class="dupla">
+          <section class="cartao funil" id="funil" aria-labelledby="tFunil">
+            <div class="cartao__cab">
+              <div>
+                <h2 id="tFunil">Do clique à cadeira</h2>
+                <p class="cartao__sub">Quantas pessoas passaram por cada etapa no período.</p>
+              </div>
+            </div>
+            <ol class="funil__lista" id="funilLista"></ol>
+            <p class="funil__pe" id="funilPe"></p>
+          </section>
+
+          <section class="cartao" aria-labelledby="tCanais">
+            <div class="cartao__cab">
+              <div>
+                <h2 id="tCanais">Por canal</h2>
+                <p class="cartao__sub">Meta e Google lado a lado, no mesmo período.</p>
+              </div>
+            </div>
+            <div id="canais"></div>
+            <div class="origem" id="origem"></div>
+          </section>
+        </div>
+
+        <section class="cartao campanhas" id="campanhas" aria-labelledby="tCamp">
+          <div class="cartao__cab">
+            <div>
+              <h2 id="tCamp">Campanhas</h2>
+              <p class="cartao__sub">Clique no título de uma coluna para ordenar.</p>
+            </div>
+            <p class="aviso-revisar" id="avisoRevisar"></p>
+          </div>
+          <div class="filtro-busca" id="filtroBusca" hidden></div>
+          <div class="tabela-rola" tabindex="0" role="region" aria-labelledby="tCamp">
+            <table class="tabela">
+              <thead>
+                <tr>
+                  <th scope="col" data-col="nome" class="esq"><button type="button">Campanha<span class="ord" aria-hidden="true"></span></button></th>
+                  <th scope="col" data-col="invest"><button type="button">Investimento<span class="ord" aria-hidden="true"></span></button></th>
+                  <th scope="col" data-col="contatos"><button type="button">Contatos<span class="ord" aria-hidden="true"></span></button></th>
+                  <th scope="col" data-col="agend"><button type="button">Agendamentos<span class="ord" aria-hidden="true"></span></button></th>
+                  <th scope="col" data-col="cpa"><button type="button">Custo por agendamento<span class="ord" aria-hidden="true"></span></button></th>
+                </tr>
+              </thead>
+              <tbody id="tabelaCorpo"></tbody>
+              <tfoot id="tabelaPe"></tfoot>
+            </table>
+          </div>
+        </section>
+
+        <p class="nota">Os agendamentos e as presenças vêm da agenda da clínica, ligados ao anúncio que trouxe a pessoa. Todos os números desta tela são dados de exemplo de uma empresa fictícia.</p>
+      </main>
+    </div>
+  </div>
+
+  <nav class="nav-baixo" aria-label="Seções do painel no celular">
+    <a href="#resumo" data-nav="resumo"><span data-ic="resumo"></span>Resumo</a>
+    <a href="#evolucao" data-nav="evolucao"><span data-ic="dia"></span>Dia a dia</a>
+    <a href="#sugestoes" data-nav="sugestoes"><span data-ic="sugestao"></span>Mudar</a>
+    <a href="#funil" data-nav="funil"><span data-ic="funil"></span>Funil</a>
+    <a href="#campanhas" data-nav="campanhas"><span data-ic="campanhas"></span>Campanhas</a>
+  </nav>
+
+  <footer class="rodape">
+    <p>Sistema de exemplo feito pela Ironleaf Software. A Velá Estética é uma empresa fictícia.</p>
+    <p class="rodape__links">
+      <a href="../clinica/">Ver a página da Velá Estética</a>
+      <a href="../">Voltar aos exemplos</a>
+    </p>
+  </footer>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

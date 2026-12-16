@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Ordens de Serviço · Giro Alto · Exemplo Ironleaf</title>
+<meta name="description" content="Sistema de exemplo feito pela Ironleaf: quadro de ordens de serviço de uma oficina mecânica fictícia.">
+<meta name="theme-color" content="#0b0d0f">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fontes/big-shoulders-stencil-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/ibm-plex-sans-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- Conjunto único de ícones: traço 1.75, cantos redondos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+  <symbol id="i-sino" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-recomecar" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol>
+  <symbol id="i-quadro" viewBox="0 0 24 24"><rect x="3.5" y="4" width="5" height="16" rx="1.5"/><rect x="9.5" y="4" width="5" height="11" rx="1.5"/><rect x="15.5" y="4" width="5" height="13.5" rx="1.5"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.75" cy="6.5" r=".9"/><circle cx="4.75" cy="12" r=".9"/><circle cx="4.75" cy="17.5" r=".9"/></symbol>
+  <symbol id="i-esq" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
+  <symbol id="i-dir" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-carro" viewBox="0 0 24 24"><path d="M3.5 15.5v-2.8c0-.7.4-1.3 1-1.6l1.7-.8 1.9-3.2c.4-.6 1-1 1.7-1h4.6c.7 0 1.3.3 1.7.9l2.2 3.3 1.7.5c.8.2 1.4 1 1.4 1.8v2.9c0 .6-.4 1-1 1h-1"/><path d="M6.4 16.5H5M15.6 16.5H8.4"/><circle cx="7.4" cy="16.5" r="1.9"/><circle cx="16.6" cy="16.5" r="1.9"/><path d="M6.5 10.3h11"/></symbol>
+  <symbol id="i-chave" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 4.9 5.2l.9-.9-2.2-.6-.6-2.2.9-.9a4 4 0 0 0-3.9-.6z"/><path d="M15.2 11.2L6 20.4a1.6 1.6 0 0 1-2.3-2.3l9.2-9.2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-check-circulo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M8.2 12.3l2.6 2.6 5-5.2"/></symbol>
+  <symbol id="i-alerta" viewBox="0 0 24 24"><path d="M10.3 4.6L3.4 16.8A2 2 0 0 0 5.1 19.8h13.8a2 2 0 0 0 1.7-3L13.7 4.6a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 16.6v.1"/></symbol>
+  <symbol id="i-dinheiro" viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="11" rx="2"/><circle cx="12" cy="12" r="2.4"/><path d="M6.5 9.5v.1M17.5 14.5v.1"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-lixo" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l.8 12h8.4L17 7"/></symbol>
+  <symbol id="i-balao" viewBox="0 0 24 24"><path d="M5 18.5l1.1-3.3A7 7 0 1 1 9 18z"/><path d="M9 11h6M9 13.8h3.5"/></symbol>
+  <symbol id="i-pronto" viewBox="0 0 24 24"><path d="M5 19.5V5"/><path d="M5 5.5h11l-2 3.5 2 3.5H5"/></symbol>
+  <symbol id="i-caixa" viewBox="0 0 24 24"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></symbol>
+</svg>
+
+<a class="pular" href="#app">Pular para o sistema</a>
+
+<div class="faixa-demo" id="faixaDemo">
+  <span>Exemplo criado pela Ironleaf · empresa fictícia · dados de exemplo</span>
+  <a href="https://ironleaf-76b.pages.dev/#contato">Quero um assim</a>
+</div>
+
+<details class="contexto" id="contexto">
+  <summary>
+    <span class="contexto__servico"><b>Software Sob Medida</b><span>R$ 9.900 · até 30 dias</span></span>
+    <span class="contexto__resumo"><b>Antes:</b> planilha que só o dono atualizava. <b>Depois:</b> cada carro com status, mecânico e prazo.</span>
+    <span class="contexto__abrir"><span>Ver o antes e depois</span><svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg></span>
+  </summary>
+  <div class="contexto__linhas">
+    <p><b class="rot rot--antes">Antes</b> As ordens de serviço ficavam numa planilha que só o dono sabia atualizar, e o cliente ligava para saber se o carro estava pronto.</p>
+    <p><b class="rot rot--depois">Depois</b> Cada carro tem uma ordem com status, mecânico e prazo; a equipe atualiza pelo celular e o cliente recebe aviso quando fica pronto.</p>
+  </div>
+</details>
+
+<main class="palco">
+<div class="janela" id="app" tabindex="-1">
+  <header class="app-topo" id="appTopo">
+    <div class="marca">
+      <svg class="marca__icone" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 30A15 15 0 1 1 32 30" class="mi-arco"/><path d="M28.6 11.4A15 15 0 0 1 32 30" class="mi-zona"/><path d="M20 23L30.5 12.5" class="mi-ponteiro"/><circle cx="20" cy="23" r="3.6" class="mi-eixo"/></svg>
+      <span class="marca__txt"><b>Giro Alto</b><small>Ordens de serviço</small></span>
+    </div>
+    <label class="busca" id="buscaCaixa">
+      <span class="sr">Buscar por placa, cliente ou número da OS</span>
+      <svg class="i" aria-hidden="true"><use href="#i-busca"/></svg>
+      <input type="search" id="busca" placeholder="Buscar placa, cliente ou nº da OS" autocomplete="off">
+      <kbd class="busca__atalho" aria-hidden="true">/</kbd>
+    </label>
+    <div class="app-topo__dir">
+      <button class="icone-btn so-celular" type="button" id="abreBusca" aria-label="Buscar" aria-expanded="false">
+        <svg class="i" aria-hidden="true"><use href="#i-busca"/></svg>
+      </button>
+      <div class="sino">
+        <button class="icone-btn" type="button" id="sino" aria-expanded="false" aria-controls="notif" aria-label="Avisos" data-dica="Avisos">
+          <svg class="i" aria-hidden="true"><use href="#i-sino"/></svg>
+          <span class="sino__n" id="sinoN" aria-hidden="true"></span>
+        </button>
+        <div class="notif" id="notif" hidden>
+          <p class="notif__tit">Avisos da oficina</p>
+          <ul class="notif__lista" id="notifLista"></ul>
+        </div>
+      </div>
+      <div class="perfil">
+        <span class="avatar avatar--perfil" aria-hidden="true">GA</span>
+        <span class="perfil__txt"><b>Oficina Giro Alto</b><small>Recepção</small></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-corpo">
+    <div class="cab">
+      <div class="cab__txt">
+        <h1>Ordens de serviço</h1>
+        <p class="cab__sub"><span id="hoje"></span><span class="cab__sep" aria-hidden="true">·</span><span id="atualizado">Atualizado há 2 min</span></p>
+      </div>
+      <div class="cab__acoes">
+        <button class="btn btn--fantasma" type="button" id="recomecar" data-dica="Volta aos dados originais">
+          <svg class="i" aria-hidden="true"><use href="#i-recomecar"/></svg>Recomeçar exemplo
+        </button>
+        <button class="btn btn--laranja so-computador" type="button" id="abrirNova">
+          <svg class="i" aria-hidden="true"><use href="#i-mais"/></svg>Nova OS
+        </button>
+      </div>
+    </div>
+
+    <section class="resumo" id="resumo" aria-label="Resumo da oficina"></section>
+
+    <div class="ferramentas">
+      <div class="alterna so-computador" role="group" aria-label="Forma de ver">
+        <button type="button" class="alterna__btn" data-visao="quadro" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-quadro"/></svg>Quadro</button>
+        <button type="button" class="alterna__btn" data-visao="lista" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-lista"/></svg>Lista</button>
+      </div>
+      <div class="mecs" id="mecs" role="group" aria-label="Filtrar por mecânico"></div>
+      <p class="ferramentas__info" id="info" aria-live="polite"></p>
+    </div>
+
+    <div class="abas" id="abas" role="tablist" aria-label="Etapas"></div>
+
+    <section class="quadro" id="quadro" aria-label="Quadro de ordens de serviço"></section>
+
+    <section class="lista" id="lista" aria-label="Lista de ordens de serviço" hidden>
+      <div class="lista__rola">
+        <table>
+          <thead>
+            <tr><th scope="col">OS</th><th scope="col">Carro</th><th scope="col">Cliente</th><th scope="col">Serviço</th><th scope="col">Mecânico</th><th scope="col">Previsão</th><th scope="col">Etapa</th><th scope="col" class="dir">Valor</th></tr>
+          </thead>
+          <tbody id="listaCorpo"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <p class="dica-arrasto" id="dicaArrasto"><svg class="i" aria-hidden="true"><use href="#i-quadro"/></svg>Arraste o cartão para outra etapa, ou passe o mouse sobre ele e use as setas.</p>
+  </div>
+</div>
+</main>
+
+<footer class="rodape">
+  <p>Sistema de exemplo feito pela Ironleaf Software. A Giro Alto é uma empresa fictícia.</p>
+  <p class="rodape__links"><a href="../oficina/">Ver a página da Giro Alto</a><a href="../">Voltar aos exemplos</a></p>
+</footer>
+
+<nav class="nav-inferior" aria-label="Navegação principal">
+  <button type="button" data-nav="quadro" aria-current="page"><svg class="i" aria-hidden="true"><use href="#i-quadro"/></svg><span>Quadro</span></button>
+  <button type="button" data-nav="nova" class="nav-inferior__nova"><span class="nav-inferior__mais"><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg></span><span>Nova OS</span></button>
+  <button type="button" data-nav="lista"><svg class="i" aria-hidden="true"><use href="#i-lista"/></svg><span>Lista</span></button>
+</nav>
+
+<!-- Painel de detalhe da OS -->
+<div class="painel" id="painel" hidden>
+  <div class="painel__fundo" data-fecha></div>
+  <aside class="painel__caixa" role="dialog" aria-modal="true" aria-labelledby="pTitulo" tabindex="-1">
+    <div class="painel__topo">
+      <div class="painel__id">
+        <span class="painel__ico" aria-hidden="true"><svg class="i"><use href="#i-carro"/></svg></span>
+        <div>
+          <h2 id="pTitulo"></h2>
+          <p class="painel__sub" id="pSub"></p>
+        </div>
+      </div>
+      <button class="icone-btn" type="button" data-fecha aria-label="Fechar detalhe">
+        <svg class="i" aria-hidden="true"><use href="#i-fechar"/></svg>
+      </button>
+    </div>
+    <div class="painel__corpo" id="pCorpo"></div>
+  </aside>
+</div>
+
+<!-- Formulário de nova OS -->
+<div class="modal" id="modalNova" hidden>
+  <div class="modal__fundo" data-fecha></div>
+  <div class="modal__caixa" role="dialog" aria-modal="true" aria-labelledby="novaTit" tabindex="-1">
+    <div class="modal__topo">
+      <div>
+        <h2 id="novaTit">Nova ordem de serviço</h2>
+        <p class="modal__sub">Entra na etapa <b>Orçamento</b>. Campos com <span aria-hidden="true">*</span><span class="sr">asterisco</span> são obrigatórios.</p>
+      </div>
+      <button class="icone-btn" type="button" data-fecha aria-label="Fechar formulário">
+        <svg class="i" aria-hidden="true"><use href="#i-fechar"/></svg>
+      </button>
+    </div>
+    <form id="formNova" novalidate>
+      <div class="campos">
+        <div class="campo">
+          <label for="fCliente">Cliente <span aria-hidden="true">*</span></label>
+          <input id="fCliente" name="cliente" autocomplete="off" placeholder="Ex.: Ana P." aria-describedby="eCliente">
+          <p class="erro" id="eCliente"></p>
+        </div>
+        <div class="campo">
+          <label for="fPlaca">Placa <span aria-hidden="true">*</span></label>
+          <input id="fPlaca" name="placa" autocomplete="off" placeholder="EXE1A23" maxlength="8" aria-describedby="dPlaca ePlaca">
+          <p class="campo__dica" id="dPlaca">Formato Mercosul. Aqui as placas são inventadas e começam com EXE.</p>
+          <p class="erro" id="ePlaca"></p>
+        </div>
+        <div class="campo">
+          <label for="fCarro">Carro <span aria-hidden="true">*</span></label>
+          <input id="fCarro" name="carro" autocomplete="off" placeholder="Ex.: Hatch 1.0 2018" aria-describedby="eCarro">
+          <p class="erro" id="eCarro"></p>
+        </div>
+        <div class="campo">
+          <label for="fMec">Mecânico <span aria-hidden="true">*</span></label>
+          <select id="fMec" name="mecanico" aria-describedby="eMec"><option value="">Escolha</option></select>
+          <p class="erro" id="eMec"></p>
+        </div>
+        <div class="campo campo--largo">
+          <label for="fServico">Serviço pedido <span aria-hidden="true">*</span></label>
+          <input id="fServico" name="servico" autocomplete="off" placeholder="Ex.: Barulho na suspensão dianteira" aria-describedby="eServico">
+          <p class="erro" id="eServico"></p>
+        </div>
+        <div class="campo">
+          <label for="fData">Previsão de entrega <span aria-hidden="true">*</span></label>
+          <input id="fData" name="data" type="date" aria-describedby="eData">
+          <p class="erro" id="eData"></p>
+        </div>
+        <div class="campo">
+          <label for="fHora">Horário</label>
+          <select id="fHora" name="hora"></select>
+        </div>
+        <div class="campo campo--largo">
+          <label for="fValor">Orçamento inicial de mão de obra (R$) <span aria-hidden="true">*</span></label>
+          <input id="fValor" name="valor" inputmode="decimal" autocomplete="off" placeholder="Ex.: 180,00" aria-describedby="dValor eValor">
+          <p class="campo__dica" id="dValor">As peças você inclui depois, no detalhe da OS. O total soma sozinho.</p>
+          <p class="erro" id="eValor"></p>
+        </div>
+      </div>
+      <div class="modal__acoes">
+        <button class="btn btn--fantasma" type="button" data-fecha>Cancelar</button>
+        <button class="btn btn--laranja" type="submit"><svg class="i" aria-hidden="true"><use href="#i-mais"/></svg>Criar OS</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Aviso de WhatsApp (simulado) -->
+<div class="modal" id="modalZap" hidden>
+  <div class="modal__fundo" data-fecha></div>
+  <div class="modal__caixa modal__caixa--zap" role="dialog" aria-modal="true" aria-labelledby="zapTit" tabindex="-1">
+    <div class="modal__topo">
+      <div class="zap__cab">
+        <span class="zap__ico" aria-hidden="true"><svg class="i"><use href="#i-check-circulo"/></svg></span>
+        <div>
+          <h2 id="zapTit">Carro pronto</h2>
+          <p class="modal__sub">No sistema real, isto envia pelo WhatsApp oficial da empresa:</p>
+        </div>
+      </div>
+      <button class="icone-btn" type="button" data-fecha aria-label="Fechar aviso">
+        <svg class="i" aria-hidden="true"><use href="#i-fechar"/></svg>
+      </button>
+    </div>
+    <div class="zap">
+      <p class="zap__para" id="zapPara"></p>
+      <div class="zap__balao" id="zapMsg"></div>
+    </div>
+    <p class="zap__nota"><svg class="i" aria-hidden="true"><use href="#i-balao"/></svg>Neste exemplo nada foi enviado. O aviso fica registrado no histórico da OS.</p>
+    <div class="modal__acoes">
+      <button class="btn btn--laranja" type="button" data-fecha>Entendi</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><svg class="i" aria-hidden="true"><use href="#i-check-circulo"/></svg><span id="toastTxt"></span></div>
+
+<script src="app.js"></script>
+</body>
+</html>
